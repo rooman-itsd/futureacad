@@ -7,7 +7,7 @@ own URL, so the ecosystem grid shows the real thing rather than icons.
 from pathlib import Path
 
 PROJECTS = [
-    {"name": "CRM",            "host": "futureacad.ae",         "url": "/transform/ai-bos",
+    {"name": "CRM",            "host": "crm.rooman.net",        "url": "https://crm.rooman.net",
      "desc": "Customer relationship platform",
      "img": "img/platforms/crm.jpg"},
     {"name": "ERP",            "host": "futureacad.ae",         "url": "/build/product/edu-erp",
