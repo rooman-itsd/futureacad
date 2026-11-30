@@ -149,6 +149,16 @@ def _load_pages():
 
 IMPORTED = _load_pages()
 _imported_mtime = (IMPORTED_FILE.stat().st_mtime, GUIDES_FILE.stat().st_mtime, saiom_content.stamp())
+_additions = (saiom_content.load_additions(), saiom_content.additions_stamp())
+
+
+def _saiom_additions(path):
+    """Sections SAIOM added to `path` (app/content/saiom/additions/*.md); re-read on change."""
+    global _additions
+    stamp = saiom_content.additions_stamp()
+    if stamp != _additions[1]:
+        _additions = (saiom_content.load_additions(), stamp)
+    return _additions[0].get(path, [])
 
 
 def _imported(path):
@@ -201,6 +211,7 @@ def _with_faq(path, page):
     """The page with its extra sections (page_sections.json) and FAQ (page_faq.json),
     placed before the closing form section."""
     added = list(json.loads(PAGE_SECTIONS_FILE.read_text(encoding="utf-8")).get(path, []))
+    added += _saiom_additions(path)
     extra = _page_faq(path)
     if extra:
         added.append({"id": "good-to-know", "dark": False, "eyebrow": "Good to know",
