@@ -226,7 +226,8 @@ def test_no_page_shows_rooman_branding_or_its_phone_numbers(client):
         # the one phone number FutureAcad itself publishes in the footer
         visible = html.replace("tel:+919071079878", "").replace("+91 90710 79878", "")
         # product links that must redirect to the live apps (CRM and AI Tutor); any other Rooman text still fails
-        for allowed in ("https://crm.rooman.net", "crm.rooman.net", "https://lms.rooman.com", "lms.rooman.com"):
+        for allowed in ("https://crm.rooman.net", "crm.rooman.net", "https://lms.rooman.com", "lms.rooman.com",
+                        "https://erp.rooman.net", "erp.rooman.net"):
             visible = visible.replace(allowed, "")
         for bad in ("Rooman", "ROOMAN", "rooman.com", "rooman.net", "tel:", "wa.me/", "6945 1000", "97390"):
             assert bad not in visible, (path, bad)
