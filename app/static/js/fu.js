@@ -118,6 +118,56 @@
   }
   window.addEventListener('resize', function () { place(state.px, state.py); });
 
+  // Find the emptiest part of the screen so Fu never stands on text, images or cards.
+  var MEDIA = /^(IMG|SVG|VIDEO|CANVAS|PICTURE|BUTTON|INPUT|TEXTAREA|SELECT|IFRAME|path|svg)$/;
+  function busyAt(px, py) {
+    var els = document.elementsFromPoint(px, py);
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (root.contains(el)) continue;
+      if (el === document.body || el === document.documentElement) return 0;
+      if (MEDIA.test(el.tagName)) return 1;
+      for (var n = el.firstChild; n; n = n.nextSibling) if (n.nodeType === 3 && n.nodeValue.trim()) return 1;
+      var cs = getComputedStyle(el), r = el.getBoundingClientRect();
+      var boxed = (cs.backgroundColor && !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor)) || cs.backgroundImage !== 'none' || parseFloat(cs.borderTopWidth) > 0;
+      if (boxed && r.width < innerWidth * 0.85) return 1; // a card or panel
+      if (cs.position === 'fixed' || cs.position === 'sticky') return 1; // header, chat buttons
+      // plain full-width wrapper: keep looking underneath
+    }
+    return 0;
+  }
+  function crowd(ax, ay) {
+    var w = root.offsetWidth, h = root.offsetHeight, m = 12, top = 84;
+    var x = m + ax * Math.max(0, innerWidth - w - 2 * m), y = top + ay * Math.max(0, innerHeight - h - top - m);
+    var hits = 0, n = 0;
+    for (var i = 0; i < 6; i++) for (var j = 0; j < 6; j++) {
+      hits += busyAt(x + (i + 0.5) * w / 6, y + (j + 0.5) * h / 6); n++;
+    }
+    return hits / n;
+  }
+  var SPOTS = [[1, 0], [1, 0.5], [1, 1], [0, 0], [0, 0.5], [0, 1], [0.5, 0], [0.5, 1], [0.75, 0], [0.25, 0], [0.75, 1], [0.25, 1]];
+  function findSpot(pref) {
+    if (innerWidth <= 640 || !document.elementsFromPoint) return null;
+    var best = null, bestScore = 9;
+    SPOTS.forEach(function (p) {
+      var sc = crowd(p[0], p[1]) + (pref && (p[0] !== pref[0] || p[1] !== pref[1]) ? 0.04 : 0); // small pull to the planned spot
+      if (sc < bestScore) { bestScore = sc; best = p; }
+    });
+    return best && { p: best, score: bestScore };
+  }
+  var spotTimer = 0;
+  function settle(pref) {
+    var f = findSpot(pref); if (f) place(f.p[0], f.p[1], true);
+  }
+  function watchSpot() { // while the page glides under Fu, step aside if content arrives
+    clearInterval(spotTimer);
+    spotTimer = setInterval(function () {
+      if (!state.running || state.paused || state.dismissed) { clearInterval(spotTimer); return; }
+      var here = crowd(state.px, state.py); if (here < 0.15) return;
+      var f = findSpot([state.px, state.py]); if (f && f.score < here - 0.15) place(f.p[0], f.p[1], true);
+    }, 1200);
+  }
+
   /* ---------- 3D robot (modelled on the Blender reference: round head, yellow eyes, navy accents) ---------- */
   function build3D() {
     if (!window.THREE) return false;
@@ -364,6 +414,7 @@
                  PAGE.next ? [{ a: 'nextpage', t: 'Go to ' + PAGE.nextName }, { a: 'exit', t: 'Finish here', alt: true }] :
                              [{ a: 'contact', t: 'Submit a problem' }, { a: 'exit', t: 'Finish', alt: true }]);
     place(s.pos[0], s.pos[1], true); wave();
+    setTimeout(function () { if (state.step === i) { settle(s.pos); watchSpot(); } }, 1500); // after the scroll lands
     if (enableShown && !state.voiceUnlocked) needEnable();
     setTimeout(function () {
       say(s.text, function () { if (last) { state.running = false; if (PAGE.next && !state.paused && !state.dismissed) goNextPage(); } else if (!state.paused && !state.dismissed) { runStep(i + 1); } });
