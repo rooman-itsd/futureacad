@@ -11,6 +11,7 @@ import re
 from pathlib import Path
 
 PAGES_DIR = Path(__file__).parent / "content" / "saiom" / "pages"
+ADDITIONS_DIR = Path(__file__).parent / "content" / "saiom" / "additions"
 FAQ_HEADING = "frequently asked questions"
 
 
@@ -130,3 +131,38 @@ def add_to_index(pages, saiom_pages):
             {"k": "title", "text": page["hero"]["h1"]["main"]},
             {"k": "text", "html": html.escape(page["description"], quote=False)},
             {"k": "badge", "text": "Guide"}]})
+
+
+def load_additions(additions_dir=ADDITIONS_DIR):
+    """{"build/ai-project-builds": [section, ...]} for every "add a section" file.
+
+    SAIOM's "Improve a page" PRs add a Markdown file under saiom/additions/ whose
+    `page:` is an existing page. Each `##` heading becomes a section and the file's
+    FAQ becomes a closing "Buyer questions" section, so the page needs no code change."""
+    out = {}
+    for md in sorted(additions_dir.glob("*.md")) if additions_dir.is_dir() else []:
+        meta, body = _front_matter(md.read_text(encoding="utf-8"))
+        path = meta["page"].strip("/")
+        slug = meta.get("slug", md.stem)
+        sections, current = [], None
+        for line in body.splitlines():
+            if line.startswith("## "):
+                current = {"title": re.sub(r"\*", "", line[3:]), "lines": []}
+                sections.append(current)
+            elif current is not None:
+                current["lines"].append(line)
+        built = [{"id": f"saiom-{slug}-{i}", "dark": False, "title": sec["title"],
+                  "blocks": _blocks(sec["lines"])} for i, sec in enumerate(sections, 1)]
+        faq = [{"q": _inline(f["question"]), "a": [_inline(f["answer"])]} for f in meta.get("faq", [])]
+        if faq:
+            built.append({"id": f"saiom-{slug}-faq", "dark": False, "title": "Buyer questions",
+                          "blocks": [{"t": "faq", "items": faq}]})
+        out.setdefault(path, []).extend(built)
+    return out
+
+
+def additions_stamp(additions_dir=ADDITIONS_DIR):
+    """Changes whenever an addition file is added, edited or removed."""
+    if not additions_dir.is_dir():
+        return ()
+    return tuple((p.name, p.stat().st_mtime) for p in sorted(additions_dir.glob("*.md")))
