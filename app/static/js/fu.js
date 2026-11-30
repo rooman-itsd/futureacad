@@ -28,7 +28,7 @@
       { id: 'scene-why', pos: [0.03, 0.92], text: "We are a team that has shipped before, with delivery hubs in Dubai, Bengaluru and Singapore." },
       { id: 'scene6', pos: [0.97, 0.88], text: "That's our home page! Next, let me show you who we are. Off to the About page!" }
     ] },
-    '/about': { steps: [
+    '/about': { next: '/services', nextName: 'Build', steps: [
       { id: 'storyHeading', pos: [0.97, 0.12], text: "Welcome to our About page! FutureAcad is a startup built for what comes next, launching production-grade platforms for mission-critical problems." },
       { id: 'foundationHeading', pos: [0.03, 0.92], text: "Everything we ship is built for real production trust, for global enterprises and for tech talent." },
       { id: 'teamHeading', pos: [0.97, 0.92], text: "These are the people behind the systems: teams across AI, research, product, quality, delivery and operations." },
@@ -37,9 +37,44 @@
       { id: 'workHeading', pos: [0.03, 0.92], text: "Four operating principles guide our architecture, our engineering teams and our partnerships." },
       { id: 'beliefsHeading', pos: [0.97, 0.92], text: "And four convictions shape everything we build, from every technical choice to every client engagement." },
       { id: 'visionHeading', pos: [0.03, 0.12], text: "Anchored in Dubai and working globally, this is our roadmap for deep tech impact." },
-      { sel: '.about-cta-section', clip: 'cta', pos: [0.97, 0.88], text: "That is the tour! Tell us the problem you want solved. We reply within 5 business days, and the scoping call is free." }
+      { sel: '.about-cta-section', clip: 'next', pos: [0.97, 0.88], text: "That's who we are! Next, let me show you what we build. Off to the Build page!" }
+    ] },
+    // Other tabs: steps find their section by heading text (h: start of the h1/h2).
+    '/services': { next: '/transform', nextName: 'Transform', steps: [
+      { h: 'Three disciplines', clip: 'intro', pos: [1, 0], text: "Welcome to Build! We work in three disciplines: AI applications, AI and IT solutions, and IT staffing." },
+      { h: 'AI products that do', clip: 'products', pos: [1, 0], text: "These AI products do the heavy lifting, from interviews and voice calls to tutoring and campus management." },
+      { h: 'How we deliver', clip: 'deliver', pos: [1, 0], text: "Here is how we deliver: we scope, build, launch, and keep supporting you after go-live." },
+      { h: "Let's discuss", clip: 'next', pos: [1, 1], text: "Got a project? Tell us about it here. Next, let's see how we transform businesses with AI!" }
+    ] },
+    '/transform': { next: '/staffing-gcc', nextName: 'Staffing', steps: [
+      { h: 'Transform with', clip: 'intro', pos: [1, 0], text: "This is Transform. We help leaders make AI a board-level outcome, not a side project." },
+      { h: 'Six ways', clip: 'ways', pos: [1, 0], text: "There are six ways to transform, so you can start wherever your business is today." },
+      { h: 'Real projects', clip: 'cases', pos: [1, 0], text: "These are real projects for named clients, with the results they delivered." },
+      { h: 'Start with a conversation', clip: 'next', pos: [1, 1], text: "Ready to start? It begins with a conversation. Next up, our staffing services!" }
+    ] },
+    '/staffing-gcc': { next: '/gcc-services', nextName: 'GCC Services', steps: [
+      { h: 'Staffing Services', clip: 'intro', pos: [1, 0], text: "Welcome to Staffing. We supply pre-trained, industry-ready engineers to your team." },
+      { h: 'The talent pool', clip: 'pool', pos: [1, 0], text: "Here is our talent pool, in numbers." },
+      { h: 'Two ways', clip: 'ways', pos: [1, 0], text: "There are two ways to deploy our workforce, so you can pick what fits your team." },
+      { h: 'Tell us the role', clip: 'next', pos: [1, 1], text: "Tell us the role, and we'll tell you the bench depth. Next, our GCC services!" }
+    ] },
+    '/gcc-services': { next: '/work', nextName: 'Work', steps: [
+      { h: 'GCC Services', clip: 'intro', pos: [1, 0], text: "This is GCC Services: your India team, built pod by pod." },
+      { h: 'The ladder', clip: 'ladder', pos: [1, 0], text: "The ladder takes you from a trial pod all the way to owning your own centre." },
+      { h: 'From contract to first', clip: 'ship', pos: [1, 0], text: "From contract to your first production release takes about eight weeks." },
+      { h: 'Book a pod sizing', clip: 'next', pos: [1, 1], text: "Book a pod sizing call here. Finally, let me show you our work!" }
+    ] },
+    '/work': { steps: [
+      { h: 'Platforms', clip: 'intro', pos: [1, 0], text: "These platforms are already live and in use today." },
+      { h: 'What we have built', clip: 'built', pos: [1, 0], text: "Here is what we have built, with a link to each product." },
+      { h: 'Your platform could be next', clip: 'end', pos: [1, 1], text: "That's the full tour! Your platform could be next. Tell us your problem, and the scoping call is free." }
     ] }
   };
+  function byHeading(t) {
+    var hs = document.querySelectorAll('main h1, main h2, h1, h2');
+    for (var i = 0; i < hs.length; i++) if (hs[i].textContent.replace(/\s+/g, ' ').trim().indexOf(t) === 0) return hs[i];
+    return null;
+  }
   var PATH = location.pathname.replace(/\/+$/, '') || '/';
   var PAGE = PAGES[PATH];
   if (!PAGE) return;
@@ -406,7 +441,7 @@
   function runStep(i) {
     if (state.paused || state.dismissed) return;
     state.step = i; state.running = true;
-    var s = STEPS[i], el = s.sel ? document.querySelector(s.sel) : document.getElementById(s.id);
+    var s = STEPS[i], el = s.h ? byHeading(s.h) : s.sel ? document.querySelector(s.sel) : document.getElementById(s.id);
     state.glideEl = el || null;
     if (el) scrollToEl(el);
     var last = i === STEPS.length - 1;
@@ -495,10 +530,31 @@
     { c: 'qa-security', k: ['security', 'secure', 'privacy', 'data', 'confidential', 'gdpr', 'compliance'], a: "Your data stays protected. We build with secure cloud hosting, access controls and clear data agreements, and we can sign an NDA before scoping.", u: '/contact' },
     { c: 'qa-industries', k: ['industry', 'industries', 'sector', 'healthcare', 'bank', 'finance', 'retail', 'education', 'government'], a: "We work across industries, including education, finance, healthcare, retail and the public sector.", u: '/services' },
     { c: 'qa-whatai', k: ['what is ai', 'artificial intelligence', 'machine learning', 'llm', 'genai', 'generative'], a: "AI lets software understand language, spot patterns and make decisions. We use it to automate real work for businesses.", u: '/guides/what-is-agentic-ai' },
+    { c: 'qa-aibos', k: ['ai-bos', 'aibos', 'ai bos', 'operating system', 'business apps', 'all in one', 'hrms'], a: "AI-BOS puts 25 business apps on one login, with AI agents working across them. We set it up and train your team.", u: '/transform/ai-bos', p: ['/transform'] },
+    { c: 'qa-score', k: ['readiness score', 'free score', 'free ai score', '5 minute', 'five minute'], a: "The free AI Readiness Score takes 5 minutes and shows where your business stands on AI today.", u: '/transform/ai-readiness-score', p: ['/transform'] },
+    { c: 'qa-workforce', k: ['upskill', 'upskilling', 'reskill', 'reskilling', 'training', 'train my team', 'workforce', 'literacy'], a: "Our AI Workforce Readiness programme runs 12 to 24 weeks. We assess your team, train each role, and measure the result.", u: '/transform/ai-workforce-readiness', p: ['/transform'] },
+    { c: 'qa-enterprise', k: ['enterprise', 'transformation', 'transform', 'large company', 'large organisation', 'pilot'], a: "For large organisations we choose where AI fits, build it, train your people and measure the results, all under one team.", u: '/transform/enterprise', p: ['/transform'] },
+    { c: 'qa-pods', k: ['pod size', 'starter pod', 'how big', 'pod-s', 'pod s', 'pod m', 'pod l', 'how many engineers', 'micro gcc', 'capability centre', 'capability center'], a: "A starter pod has 3 engineers. Pod-M has 6 and Pod-L has 12. You can add pods each quarter, up to 50 or more engineers.", u: '/gcc-services', p: ['/gcc-services'] },
+    { c: 'qa-bot', k: ['build operate transfer', 'build operate', 'handover', 'hand over', 'ownership', 'transfer'], a: "With Build, Operate, Transfer we run your centre for 24 to 36 months, then hand you the team, entity, office and IP.", u: '/gcc-services', p: ['/gcc-services'] },
+    { c: 'qa-gccweeks', k: ['first ship', 'first release', 'pod sizing', 'eight weeks', '8 weeks', 'how fast', 'how quickly', 'how soon'], a: "It starts with a 30-minute pod sizing call, and your first production release ships by week 8.", u: '/gcc-services', p: ['/gcc-services'] },
+    { c: 'qa-staffmodel', k: ['contract staffing', 'contract hire', 'permanent', 'augmentation', 'shortlist', 'recruitment', 'placement', 'hire engineers', 'hire an engineer'], a: "Contract hires are billed as a monthly margin, and permanent hires as a one-time fee. Shortlists arrive in 7 to 14 days.", u: '/staffing-gcc/staffing', p: ['/staffing-gcc'] },
+    { c: 'qa-markets', k: ['markets', 'countries', 'international', 'abroad', 'overseas', 'worldwide'], a: "We hire for India and 13 international markets, with hubs in Dubai, Bengaluru and Singapore.", u: '/staffing-gcc/international', p: ['/staffing-gcc'] },
+    { c: 'qa-work', k: ['platforms', 'live products', 'built so far', 'portfolio', 'your work', 'what have you built'], a: "We have platforms already live: a CRM, an ERP, an AI tutor and HireAI. Each is a real product in production.", u: '/work', p: ['/work'] },
     { c: 'qa-thanks', k: ['thank', 'thanks', 'great', 'awesome', 'cool', 'bye'], a: "You're welcome! I'm here whenever you need me. Just tap the mic and ask." },
     { c: 'qa-hello', k: ['hello', 'hi', 'hey', 'good morning', 'good evening'], a: "Hi there! Ask me about our AI services, pricing, timelines or how to get started." }
   ];
   KB.forEach(function (e) { CLIPS[e.a] = e.c; });
+  // "What is this section / explain this / what are you showing": answer from the part of the page in view.
+  var THIS_Q = /\b(this|these|here|current|that)\b.*\b(section|page|part|screen|tab|area)\b|\b(what|explain|tell me|describe)\b.*\b(this|these|here)\b|\bwhat are you (saying|showing|talking)\b|\bwhat is on (the )?(screen|page)\b/;
+  function visibleStep() {
+    var best = null;
+    STEPS.forEach(function (st) {
+      var el = st.h ? byHeading(st.h) : st.sel ? document.querySelector(st.sel) : document.getElementById(st.id);
+      if (el && el.getBoundingClientRect().top <= innerHeight * 0.62) best = st;
+    });
+    return best || STEPS[0];
+  }
+  var lastScore = 0;
   function answer(q) {
     var s = ' ' + q.toLowerCase().replace(/[^a-z0-9 ]/g, ' ') + ' ', best = null, score = 0;
     KB.forEach(function (e) {
@@ -506,8 +562,14 @@
         var hit = s.indexOf(' ' + w + ' ') > -1 || (w.length >= 4 && s.indexOf(' ' + w) > -1);
         if (hit) n += w.split(' ').length * 2 + (w.length >= 6 ? 1 : 0);
       });
+      if (n && e.p && e.p.indexOf(PATH) > -1) n += 3; // the visitor is on that page right now
       if (n > score) { score = n; best = e; }
     });
+    lastScore = score;
+    if (THIS_Q.test(q.toLowerCase()) && score < 5) { // no specific topic named: explain what is on screen
+      var st = visibleStep();
+      return { c: 'step', a: st.text };
+    }
     return best || { c: 'qa-fallback', a: "I'm not sure about that one yet. Tell our team your question and they will reply within 5 business days.", u: '/build/submit-a-problem' };
   }
   function ask(q) {
