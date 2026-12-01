@@ -547,7 +547,7 @@
      ============================================================ #}
   <section class="fa-collage" id="scene-statement" aria-labelledby="stmtQuote">
     <div class="fa-collage__tiles" aria-hidden="true">
-      {% for p in projects if p.img %}{% if loop.index <= 6 %}
+      {% for p in projects if p.img %}{% if loop.index <= 4 %}
       <span class="fa-collage__tile">
         <img src="{{ url_for('static', filename=p.img) }}" alt="" loading="lazy" />
       </span>
