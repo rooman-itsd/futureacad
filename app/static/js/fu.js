@@ -603,7 +603,7 @@
     rec.onresult = function (e) {
       heard = '';
       for (var i = 0; i < e.results.length; i++) heard += e.results[i][0].transcript;
-      textEl.textContent = '“' + heard + '”';
+      // The words heard are not shown: Fu simply answers.
       clearTimeout(idle);
       if (e.results[e.results.length - 1].isFinal) { got = true; finish(); }
       else idle = setTimeout(finish, 900); // answer as soon as the visitor pauses
