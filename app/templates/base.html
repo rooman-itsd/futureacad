@@ -272,7 +272,7 @@
   {# Fu the guide robot on the other tour tabs (Home and About load it themselves). #}
   {% if request.path.rstrip('/') in ('/services', '/transform', '/staffing-gcc', '/gcc-services', '/work') %}
   <link rel="stylesheet" href="{{ url_for('static', filename='css/fu.css', v='14') }}" />
-  <script src="{{ url_for('static', filename='js/fu.js', v='24') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/fu.js', v='25') }}" defer></script>
   {% endif %}
 </body>
 </html>
