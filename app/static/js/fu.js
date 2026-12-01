@@ -333,7 +333,7 @@
     var vs = synth.getVoices() || [];
     var en = vs.filter(function (v) { return /^en(-|_|$)/i.test(v.lang); });
     // child voices first (Edge ships 'Ana' and 'Maisie'), then bright female voices raised in pitch
-    var prefs = [/ana/i, /maisie/i, /child|kid/i, /jenny|aria|sonia|libby/i, /google uk english female/i, /google us english/i, /samantha|karen|serena|moira/i, /female/i, /natural/i];
+    var prefs = [/\bana\b/i, /maisie/i, /child|kid/i, /jenny|aria|sonia|libby/i, /google uk english female/i, /google us english/i, /samantha|karen|serena|moira/i, /female/i, /natural/i];
     for (var i = 0; i < prefs.length; i++) { var m = en.filter(function (v) { return prefs[i].test(v.name); })[0]; if (m) { voice = m; return; } }
     voice = en[0] || null;
   }
@@ -389,7 +389,7 @@
     if (!synth) { silent(); return; }
     var u = new SpeechSynthesisUtterance(text);
     if (voice) { u.voice = voice; u.lang = voice.lang; } else { u.lang = 'en-US'; }
-    var kid = voice && /ana|maisie|child|kid/i.test(voice.name);
+    var kid = voice && /\bana\b|maisie|child|kid/i.test(voice.name);
     u.rate = kid ? 1.05 : 1.1; u.pitch = kid ? 1.2 : 1.9; u.volume = 1; // child-like: high, bright, slightly quick
     var started = false;
     u.onstart = function () { started = true; if (my === state.token) setSpeaking(true); };
@@ -556,7 +556,8 @@
   }
   var lastScore = 0;
   function answer(q) {
-    var s = ' ' + q.toLowerCase().replace(/[^a-z0-9 ]/g, ' ') + ' ', best = null, score = 0;
+    // Speech recognition writes our name many ways ("future academy", "future a cad", "future arcade"); read them all as FutureAcad.
+    var s = ' ' + q.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/future\s*(a\s*cad\w*|acad\w*|arcade|a\s*kad\w*|academic\w*|accad\w*)/g, 'futureacad').replace(/\s+/g, ' ') + ' ', best = null, score = 0;
     KB.forEach(function (e) {
       var n = 0; e.k.forEach(function (w) {
         var hit = s.indexOf(' ' + w + ' ') > -1 || (w.length >= 4 && s.indexOf(' ' + w) > -1);
