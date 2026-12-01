@@ -540,6 +540,10 @@
     { c: 'qa-staffmodel', k: ['contract staffing', 'contract hire', 'permanent', 'augmentation', 'shortlist', 'recruitment', 'placement', 'hire engineers', 'hire an engineer'], a: "Contract hires are billed as a monthly margin, and permanent hires as a one-time fee. Shortlists arrive in 7 to 14 days.", u: '/staffing-gcc/staffing', p: ['/staffing-gcc'] },
     { c: 'qa-markets', k: ['markets', 'countries', 'international', 'abroad', 'overseas', 'worldwide'], a: "We hire for India and 13 international markets, with hubs in Dubai, Bengaluru and Singapore.", u: '/staffing-gcc/international', p: ['/staffing-gcc'] },
     { c: 'qa-work', k: ['platforms', 'live products', 'built so far', 'portfolio', 'your work', 'what have you built'], a: "We have platforms already live: a CRM, an ERP, an AI tutor and HireAI. Each is a real product in production.", u: '/work', p: ['/work'] },
+    { c: 'qa-help', k: ['what can you do', 'how can you help', 'what can i ask', 'help', 'what do you know', 'what can you answer'], a: "I can tell you about our services, pricing, timelines, GCC pods and staffing, and how to get started. Tap the mic and ask, or let me take you on a tour." },
+    { c: 'qa-tour', k: ['how does the tour work', 'how do i take the tour', 'tour', 'guide me', 'show me around'], a: "Tap Start tour and I will walk you through each page, scrolling and explaining as I go. You can pause me, or ask a question at any time." },
+    { c: 'qa-different', k: ['what makes you different', 'why choose you', 'why you', 'different', 'better than', 'competitors', 'advantage', 'why futureacad'], a: "We ship AI products that are already in production: a CRM, an ERP, an AI tutor and HireAI. We also offer fixed-scope builds, outcome-based pricing, and delivery hubs in Dubai, Bengaluru and Singapore." },
+    { c: 'qa-tech', k: ['technologies', 'technology', 'tech stack', 'programming', 'languages', 'mobile app', 'mobile apps', 'ios', 'android', 'flutter', 'react', 'cloud', 'aws', 'azure'], a: "Yes, our engineers build mobile apps for iOS and Android with Flutter and React Native, alongside full-stack web, AI and agentic systems, and cloud on AWS, Azure and GCP." },
     { c: 'qa-thanks', k: ['thank', 'thanks', 'great', 'awesome', 'cool', 'bye'], a: "You're welcome! I'm here whenever you need me. Just tap the mic and ask." },
     { c: 'qa-hello', k: ['hello', 'hi', 'hey', 'good morning', 'good evening'], a: "Hi there! Ask me about our AI services, pricing, timelines or how to get started." }
   ];
@@ -557,7 +561,7 @@
   var lastScore = 0;
   function answer(q) {
     // Speech recognition writes our name many ways ("future academy", "future a cad", "future arcade"); read them all as FutureAcad.
-    var s = ' ' + q.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/future\s*(a\s*cad\w*|acad\w*|arcade|a\s*kad\w*|academic\w*|accad\w*)/g, 'futureacad').replace(/\s+/g, ' ') + ' ', best = null, score = 0;
+    var s = ' ' + q.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\b(?:future|futur|fewture)\s*(?:a\s*c(?:ad\w*|id|at|d|ard|k)?|a\s*kad\w*|c\s*ad\w*|k\s*ad\w*|arcad\w*|acad\w*|academ\w*|accad\w*)\b/g, 'futureacad').replace(/\s+/g, ' ') + ' ', best = null, score = 0;
     KB.forEach(function (e) {
       var n = 0; e.k.forEach(function (w) {
         var hit = s.indexOf(' ' + w + ' ') > -1 || (w.length >= 4 && s.indexOf(' ' + w) > -1);
@@ -573,11 +577,13 @@
     }
     return best || { c: 'qa-fallback', a: "I'm not sure about that one yet. Tell our team your question and they will reply within 5 business days.", u: '/build/submit-a-problem' };
   }
-  function ask(q) {
+  function ask(q, byVoice) {
     q = (q || '').trim(); if (!q) return;
     if (state.running && !state.paused) { state.paused = true; clearTimeout(state.timer); pauseBtn.innerHTML = ICON.play; }
     var r = answer(q);
-    show(r.a, (r.u ? [{ a: 'go', t: 'Open page', u: r.u }] : []).concat([{ a: 'start', t: 'Take the tour', alt: true }]));
+    // A spoken question is never echoed back, except when Fu cannot answer it: then say what was heard, so it can be fixed.
+    show(byVoice && r.c === 'qa-fallback' ? r.a + ' (I heard: “' + q + '”.)' : r.a,
+         (r.u ? [{ a: 'go', t: 'Open page', u: r.u }] : []).concat([{ a: 'start', t: 'Take the tour', alt: true }]));
     if (r.u) actions.querySelector('[data-a="go"]').dataset.u = r.u;
     say(r.a, null);
   }
@@ -595,7 +601,7 @@
   }
   function startRec() {
     var got = false, heard = '', idle = 0, done = false;
-    var finish = function () { if (done) return; done = true; clearTimeout(idle); try { rec.abort(); } catch (x) {} listening = false; root.classList.remove('is-listening'); if (heard.trim()) ask(heard); };
+    var finish = function () { if (done) return; done = true; clearTimeout(idle); try { rec.abort(); } catch (x) {} listening = false; root.classList.remove('is-listening'); if (heard.trim()) ask(heard, true); };
     rec = new Rec();
     rec.lang = (navigator.language && /^en/i.test(navigator.language)) ? navigator.language : 'en-IN';
     rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
@@ -612,7 +618,7 @@
     rec.onend = function () {
       if (done) return; done = true; clearTimeout(idle);
       listening = false; root.classList.remove('is-listening');
-      if (heard.trim()) ask(heard); else if (!got) micMsg('no-speech');
+      if (heard.trim()) ask(heard, true); else if (!got) micMsg('no-speech');
     };
     rec.start();
   }
