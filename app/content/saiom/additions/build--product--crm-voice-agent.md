@@ -1,101 +1,99 @@
 ---
-title: "AI Voice Agent for Inbound & Outbound Sales Calls in India"
-description: "CRM Voice Agent handles inbound and outbound sales calls 24/7, scores every lead 0–100 in your CRM and hands over to your team. Start with a 500-lead pilot."
+title: "AI Calling Agent for Lead Follow-Up and Qualification"
+description: "FutureAcad's CRM Voice Agent follows up leads, scores them 0–100, handles objections and hands calls to your team, 24/7. Start with a 500-lead pilot."
 slug: "build--product--crm-voice-agent"
 page: "/build/product/crm-voice-agent"
-date: "2026-11-30"
-updated: "2026-11-30"
+date: "2026-12-02"
+updated: "2026-12-02"
 author: "FutureAcad"
 source: "SAIOM"
-faq: [{"question": "What is a good AI voice agent for inbound and outbound sales calls in India?", "answer": "CRM Voice Agent by FutureAcad makes and receives calls 24/7. It scores leads 0–100, logs every call in your CRM and transfers to a person or another AI agent when the lead is ready. It is optimised for Indian English telephony."}, {"question": "How does the AI score leads in my CRM?", "answer": "After each call the agent gives the lead a score from 0 to 100, updates the CRM status automatically and adds an AI summary. Leads and outcomes sync both ways, so your team sees the score where they already work."}, {"question": "Can one tool do both inbound and outbound calls?", "answer": "Yes. The same agent answers incoming calls and runs outbound campaigns, with parallel dialling, retry logic, throttling and SIP provider selection."}, {"question": "How do we test it without a big commitment?", "answer": "Run a pilot of 500 leads. You measure the contact rate and the qualified-lead yield, then decide whether to scale up. Ask for a demo to agree the pilot scope."}, {"question": "Is our call data secure?", "answer": "The product runs on an AWS stack with Fernet encryption, AWS Secrets Manager and private subnets. Calls also pass through real-time toxicity moderation with incident logging. FutureAcad states ISO 9001:2015, ISO 27001 and SEI-CMMI Level 3 compliance in every delivery hub."}, {"question": "Can it be adapted to our sales process?", "answer": "Yes. Set your own script, goals and transfer rules during setup. For deeper changes, Custom Build adapts the product to your workflow. Submit the problem and FutureAcad replies within 5 business days."}]
+faq: [{"question": "Can AI make follow-up calls to leads automatically?", "answer": "Yes. CRM Voice Agent makes outbound calls 24/7, retries leads who didn't answer, and can hand a lead to another AI agent for follow-up. Every call is logged in your CRM, so your team sees the full history."}, {"question": "Can a voice agent transfer a call to a human when needed?", "answer": "Yes. When a lead is ready for a counsellor, closer or expert, the agent transfers the live call to that person. The score and AI summary are already in your CRM, so they start with context."}, {"question": "Can an AI calling agent handle large lead lists?", "answer": "Yes. Campaign management includes parallel dialling, retry logic, throttling, SIP provider selection and compliance controls. Share your list size and call volume and we'll scope it. Start with a pilot of 500 leads before you scale."}, {"question": "Can an AI calling agent qualify leads before passing them to sales?", "answer": "Yes. It scores every lead from 0 to 100, updates the CRM status automatically and writes an AI summary after each call. You decide what counts as ready, and only those leads are transferred to your sales team."}, {"question": "Can an AI phone agent handle customer objections?", "answer": "Yes. It handles objections as part of the qualification conversation, within the script and goals you set. If a call turns abusive, real-time moderation ends it and logs the incident."}, {"question": "How do I know it will work on my leads?", "answer": "Run the pilot. You test 500 of your leads and measure contact-rate uplift and qualified-lead yield before committing. Pricing is quoted at the demo and depends on call volume."}]
 ---
 
-## One voice agent for inbound and outbound sales calls, scored in your CRM
+## Yes: it follows up, qualifies, handles objections and hands over
 
-**CRM Voice Agent** from FutureAcad handles both inbound and outbound sales calls around the clock. It scores each lead from 0 to 100, writes the result and an AI summary into your CRM, and passes the call to a person or another AI agent when the lead is ready.
+CRM Voice Agent follows up with leads automatically, around the clock. It scores each one from 0 to 100, handles objections on the call, and logs the outcome in your CRM. When a lead is ready, it transfers the call to a person or to another AI agent.
 
-It is optimised for Indian English telephony. You can test it on a pilot of 500 leads before committing to a wider rollout.
+Campaign controls (parallel dialling, retry logic, throttling) let it work through large lead lists without your team dialling by hand.
 
-## How to judge any AI voice agent for sales calls in India
+## What happens at each stage of a lead's journey
 
-Use these questions on every tool you shortlist, including ours. Here is how CRM Voice Agent answers each one.
+Each buyer question maps to a specific control in the product. You decide the rules in the script and goals step.
 
-### Does it handle both inbound and outbound?
+### Follow-up calls
 
-*Calls*
+*Automatic*
 
-Yes. One agent takes incoming calls and makes outgoing ones, 24/7. You do not need a separate tool for each direction.
+Retry logic re-dials leads who didn't pick up. Once a lead has spoken to the agent, an AI-to-AI transfer can run the follow-up conversation. Every attempt and outcome is written back to your CRM, so nobody chases the same lead twice.
 
-### Does the score land in the CRM?
+### Large lead lists
 
-*Scoring*
+*Scale*
 
-Yes. Each lead gets a 0–100 score, the CRM status updates automatically and every call carries an AI summary. Leads and outcomes sync both ways.
+Parallel dialling runs many calls at once. Throttling sets the pace, SIP provider selection chooses the carrier route, and compliance settings keep campaigns within your region's calling rules. We don't publish a call-volume cap, so tell us your list size and we'll scope it.
 
-### What happens when a lead is ready?
+### Qualifying before sales
 
-*Handover*
+*Qualification*
 
-The call goes to a person (a counsellor, closer or expert) or to another AI agent for follow-up. Nothing is dropped on the floor.
+Each call ends with a 0–100 score, an automatic CRM status update and an AI summary. Your team sees who is worth a call and why. You set what the agent asks and when a lead counts as ready.
 
-### Which languages does it speak?
+### Customer objections
 
-*Language*
+*Objections*
 
-It is optimised for Indian English. Other languages, including Arabic, depend on the setup, and we confirm what we can offer before you commit.
+The agent handles objections within the script and goals you set, answering and moving the conversation on rather than hanging up. If a caller turns abusive, real-time moderation scores toxicity, ends the call and logs the incident.
 
-### How do you prove it works?
+### Handover to a human
 
-*Proof*
+*Transfer*
 
-A pilot of 500 leads that measures contact-rate uplift and qualified-lead yield. You see results before you scale.
+When a lead is ready for a counsellor, closer or expert, the call is transferred to that person. The AI summary and score are already in the CRM, so they pick up with context.
 
-### Is the data protected?
+## Built for teams with more leads than call hours
 
-*Security*
+CRM Voice Agent suits teams whose leads wait too long for a first call or a second attempt:
+- **Sales and admissions teams** that want only qualified leads, with a score and summary, to reach counsellors and closers.
+- **Call centres and support teams** that want inbound and outbound calls covered around the clock, with a person stepping in when needed.
+- **Real estate firms and small businesses** that need enquiries answered, bookings taken and site visits scheduled.
 
-The stack uses Fernet encryption, AWS Secrets Manager and private subnets. FutureAcad also states ISO 27001 compliance across its delivery hubs.
+It is optimised for Indian English telephony. If you need other languages, including Arabic, tell us and we'll confirm what we can offer before you commit.
 
-## Who it suits, and what to know before you book
+## Test it on 500 of your own leads
 
-**A good fit if:**
-- You have lead lists that need fast first contact and qualification, such as admissions, real estate or sales teams.
-- You want a person to take over only once a lead is worth their time.
-- You want your CRM to be the system of record, not a separate dashboard.
+1. **Share your CRM and lead list**: Leads and outcomes sync both ways.
+2. **Define qualified and ready**: Set the questions, the objection responses and the point at which the call transfers to a person.
+3. **Run the 500-lead pilot**: Compare contact rate and qualified-lead yield with your current process.
+4. **Scale or adapt**: Run campaigns in parallel, or use Custom Build to fit your workflow. Custom Build offers a free scoping call and a working first version in 6 to 8 weeks.
 
-**Be aware that:**
-- Language coverage beyond Indian English is confirmed per setup.
-- Pricing is quoted at a demo and depends on call volume. Bring your numbers.
-- If your workflow is unusual, [Custom Build](/build/custom-ai-builds) can adapt the product. FutureAcad replies to submitted problems within 5 business days and offers a free scoping call.
+## Can an AI calling agent really do this?
 
-## Choosing an AI voice agent for sales calls
+### Can AI make follow-up calls to leads automatically?
 
-### What is a good AI voice agent for inbound and outbound sales calls in India?
+Yes. CRM Voice Agent makes outbound calls 24/7, retries leads who didn't answer, and can hand a lead to another AI agent for follow-up. Every call is logged in your CRM, so your team sees the full history.
 
-CRM Voice Agent by FutureAcad makes and receives calls 24/7. It scores leads 0–100, logs every call in your CRM and transfers to a person or another AI agent when the lead is ready. It is optimised for Indian English telephony.
+### Can a voice agent transfer a call to a human when needed?
 
-### How does the AI score leads in my CRM?
+Yes. When a lead is ready for a counsellor, closer or expert, the agent transfers the live call to that person. The score and AI summary are already in your CRM, so they start with context.
 
-After each call the agent gives the lead a score from 0 to 100, updates the CRM status automatically and adds an AI summary. Leads and outcomes sync both ways, so your team sees the score where they already work.
+### Can an AI calling agent handle large lead lists?
 
-### Can one tool do both inbound and outbound calls?
+Yes. Campaign management includes parallel dialling, retry logic, throttling, SIP provider selection and compliance controls. Share your list size and call volume and we'll scope it. Start with a pilot of 500 leads before you scale.
 
-Yes. The same agent answers incoming calls and runs outbound campaigns, with parallel dialling, retry logic, throttling and SIP provider selection.
+### Can an AI calling agent qualify leads before passing them to sales?
 
-### How do we test it without a big commitment?
+Yes. It scores every lead from 0 to 100, updates the CRM status automatically and writes an AI summary after each call. You decide what counts as ready, and only those leads are transferred to your sales team.
 
-Run a pilot of 500 leads. You measure the contact rate and the qualified-lead yield, then decide whether to scale up. Ask for a demo to agree the pilot scope.
+### Can an AI phone agent handle customer objections?
 
-### Is our call data secure?
+Yes. It handles objections as part of the qualification conversation, within the script and goals you set. If a call turns abusive, real-time moderation ends it and logs the incident.
 
-The product runs on an AWS stack with Fernet encryption, AWS Secrets Manager and private subnets. Calls also pass through real-time toxicity moderation with incident logging. FutureAcad states ISO 9001:2015, ISO 27001 and SEI-CMMI Level 3 compliance in every delivery hub.
+### How do I know it will work on my leads?
 
-### Can it be adapted to our sales process?
+Run the pilot. You test 500 of your leads and measure contact-rate uplift and qualified-lead yield before committing. Pricing is quoted at the demo and depends on call volume.
 
-Yes. Set your own script, goals and transfer rules during setup. For deeper changes, Custom Build adapts the product to your workflow. Submit the problem and FutureAcad replies within 5 business days.
+## See it call your leads
 
-## See it on your own leads
-
-Tell us your call volume, languages and CRM, and we will set up a CRM Voice Agent demo and agree a 500-lead pilot.
+Tell us your lead volume and how you qualify today. We'll set up a demo and scope a 500-lead pilot.
 
 [Request a demo](mailto:info@futureacad.ae)
