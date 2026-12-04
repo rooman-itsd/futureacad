@@ -32,6 +32,18 @@
     opacity: 0 !important;
     filter: none !important;
   }
+  #scene-caps .fa-card--feature .fa-p a {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(255, 255, 255, 0.55);
+    transition: color 0.25s, text-decoration-color 0.25s;
+  }
+  #scene-caps .fa-card--feature .fa-p a:hover,
+  #scene-caps .fa-card--feature .fa-p a:focus-visible {
+    color: var(--c-secondary);
+    text-decoration-color: currentColor;
+  }
 </style>
 {% endblock %}
 
@@ -145,7 +157,7 @@
           </svg>
           <span class="fa-card__tag">01 — AI Applications</span>
           <h3 class="fa-h3">Production AI products, not demonstrations.</h3>
-          <p class="fa-p">AI Suite, voice agents, tutors, and custom builds — production-ready AI
+          <p class="fa-p">AI Suite, voice agents, a <a href="/build/product/ai-tutor">voice-based AI tutor</a>, and custom builds — production-ready AI
             that automates work and grows revenue. Every build is grounded in your data, wrapped
             in access controls, and measured against a business outcome.</p>
           <div class="fa-row__media fa-row__media--wide reveal-in" style="margin:6px 0 2px">
