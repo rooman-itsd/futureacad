@@ -1,90 +1,97 @@
 ---
-title: "Fixed-Scope AI Project Builds with Bengaluru Delivery"
-description: "FutureAcad delivers fixed-scope, fixed-timeline AI builds from its Bengaluru hub, with a named delivery lead and 30 days of hypercare after launch."
+title: "AI Integration with CRM, ERP and Your Data | FutureAcad"
+description: "Connect AI to your CRM or ERP, test it on your real data in 4 weeks, measure accuracy and cost, and have FutureAcad run it. Fixed scope, Dubai-based."
 slug: "build--ai-project-builds"
 page: "/build/ai-project-builds"
-date: "2026-11-30"
-updated: "2026-11-30"
+date: "2026-12-02"
+updated: "2026-12-02"
 author: "FutureAcad"
 source: "SAIOM"
-faq: [{"question": "Which companies in Bengaluru offer fixed-scope, fixed-timeline AI project builds with post-launch support?", "answer": "FutureAcad does. It delivers AI Project Builds of 4, 8 or 24 weeks to a scope agreed in writing, with a named delivery lead and 30 days of hypercare after launch. Bengaluru is one of its three delivery hubs. When comparing any vendor, ask for the scope, the end date and the post-launch terms in writing."}, {"question": "What post-launch support is included in a fixed-scope AI build?", "answer": "A production build includes 30 days of hypercare after cutover, plus monitoring and runbooks. After that you can take it over yourself, have FutureAcad run it as a Managed AI Function, or move to a GCC pod."}, {"question": "How long does a fixed-timeline AI project take?", "answer": "There are three sizes. Spark is a 4-week prototype on your real data with a go/no-go recommendation. Build is an 8-week production capability integrated with up to 3 of your systems. Scale is a 24-week programme delivering 2 to 4 production capabilities."}, {"question": "Is the delivery team actually in Bengaluru?", "answer": "Bengaluru is one of FutureAcad's three delivery hubs, with Dubai and Singapore. The company is headquartered in Dubai (Meydan Free Zone) and builds with engineering capacity in India."}, {"question": "How do I get a quote for a fixed-scope AI build?", "answer": "Send a one-page brief to info@futureacad.ae. You get a scoped statement of work within 48 hours, and the price is fixed to that scope."}, {"question": "Can I keep working with the same team after launch?", "answer": "Yes. The project fee can be credited against a Managed AI Function or a GCC pod, so the team that built it can carry on running or extending it."}]
+faq: [{"question": "Can an AI development company integrate AI with our existing CRM or ERP?", "answer": "Yes. An 8-week FutureAcad AI Project Build is integrated with up to 3 of your systems, with monitoring, runbooks and 30 days of hypercare. Name the systems in your one-page brief and the statement of work will state how each is connected."}, {"question": "Can an external team build and manage AI capabilities for my business?", "answer": "Yes. FutureAcad builds it to a fixed scope with a named delivery lead, then either hands it over or runs it as a Managed AI Function billed per seat, transaction or month against SLAs. If you want engineers you direct yourself, a GCC Pod gives you 3–6 India-based engineers on a monthly bill."}, {"question": "How can I test an AI solution using my company's real data?", "answer": "Start with a 4-week Spark prototype. A 2-engineer pod works on your real data and delivers accuracy and cost measurements with a go/no-go recommendation. The fee can be credited against a Managed AI Function or GCC Pod if you continue."}, {"question": "How can businesses connect AI applications with tools like Salesforce, Zoho or SAP?", "answer": "Send a one-page brief naming the tools and what the AI should do in them. We reply with a scoped statement of work within 48 hours. The connection is then built and demoed weekly on staging and tested with your team in UAT before it goes live."}, {"question": "How can businesses measure the accuracy, cost and business value of an AI solution?", "answer": "Agree the success metrics in writing during discovery, measure accuracy and cost on your real data in a prototype, and compare results against a baseline after deployment. For a costed view before you build, the 4-week AI Readiness Audit ranks your top three use cases by NPV."}]
 ---
 
-## Fixed-scope AI builds with Bengaluru delivery and support after launch
+## Integrate it, test it on your data, and have us run it.
 
-Yes. FutureAcad sells AI Project Builds at a fixed scope and a fixed timeline: 4, 8 or 24 weeks, with a named delivery lead and 30 days of hypercare after launch. Bengaluru is one of our three delivery hubs, alongside Dubai and Singapore.
+Yes. An 8-week AI Project Build integrates a production AI capability with up to 3 of your systems, such as a CRM, an ERP or an internal database. You can first test the idea in a 4-week Spark prototype on your real data, which ends with accuracy and cost measurements and a go/no-go recommendation.
 
-After hypercare you choose what happens next: hand the build to your own team, have us run it as a Managed AI Function, or move to a dedicated GCC engineering pod. Send a one-page brief and we reply with a scoped statement of work within 48 hours.
+An external team can also run it afterwards. FutureAcad offers [Managed AI Functions](/transform/managed-ai-functions), billed per seat, transaction or month against SLAs, and [GCC Pods](/gcc-services) of 3–6 engineers that you direct day to day.
 
-## What support looks like once your AI build is live
+## Which FutureAcad option answers which question
 
-A launch is not the finish line. Here are the four paths after go-live, so you can compare them before you sign.
+Each buyer question maps to a defined offer with a stated scope.
 
-### Hypercare
+### Connect AI to your CRM or ERP
 
-*Included*
+*Build · 8 weeks*
 
-30 days of close support after production cutover, with the same delivery lead who ran the build. Included with the project.
+The 8-week Build integrates with up to 3 of your systems. Name them in your one-page brief and the statement of work, returned within 48 hours, confirms how each is connected. The CRM Voice Agent already logs calls in the CRM.
 
-### Handover to your team
+### Test on your real data first
 
-*Your team runs it*
+*Spark · 4 weeks*
 
-Runbooks and monitoring are delivered at launch, so your engineers can own the system once hypercare ends.
+Spark is a 2-engineer pod working for 4 weeks on your own data. It ends with accuracy and cost measurements and a go/no-go recommendation, so you commit to a larger build only when the numbers justify it.
 
-### Managed AI Function
+### Have an outside team build and manage it
 
-*We run it*
+*Build, then run*
 
-FutureAcad runs the capability for you, billed per seat, transaction or month against SLAs. The project fee can be credited against it.
+A named delivery lead builds it to a fixed scope. After the 30 days of hypercare, a Managed AI Function runs it against SLAs, or a GCC Pod gives you engineers you direct daily.
 
-[See Managed AI Functions](/transform/managed-ai-functions)
+### Prove the value
 
-### GCC engineering pod
+*Audit · Outcome-based*
 
-*You direct it*
+Start with the [AI Readiness Audit](/transform/ai-readiness-audit): 4 weeks, with the top three use cases ranked by NPV and a costed 12-month roadmap. If you want to pay only for results, [Outcome-Based AI](/transform/outcome-based-ai) is billed only once a measured business result appears.
 
-A dedicated pod of 3–6 India-based engineers on a monthly bill, which you direct daily. The project fee can be credited here too.
+## Salesforce, Zoho, SAP: what to tell us
 
-[See GCC Services](/gcc-services)
+Integration depends on the system, its version and the access your IT team can grant, so we don't claim a one-size connector list. What we commit to is the process:
 
-## Who should buy a fixed-scope build, and where Bengaluru fits
+- Name the systems in your one-page brief (for example Salesforce, Zoho or SAP) and say what the AI should read or write.
+- Discovery in weeks 1–2 includes a data assessment and success metrics agreed in writing.
+- Integration is built and demoed weekly on staging, then tested in UAT with your team before cutover.
 
-A project build suits teams with a clear use case, accessible data and a date to commit to. If you are still deciding whether an idea works, start with the 4-week prototype on your real data. It ends in a go/no-go recommendation.
+If a system can't be connected within the scope, you'll know at the statement of work, not at week 7.
 
-Delivery runs from our hubs in Bengaluru, Dubai and Singapore. Every hub is stated as ISO 9001:2015, ISO 27001 and SEI-CMMI Level 3 compliant. FutureAcad is a Dubai-registered company with engineering capacity in India, so you get a Bengaluru-based delivery team and one commercial contract.
+## How accuracy, cost and value get measured
 
-- **Right fit:** a defined AI capability, a deadline and no need for ongoing operation.
-- **Better elsewhere:** if you want it run for you, choose Managed AI Functions. If you want a team you direct daily, choose a GCC pod. If you want a standard app built free, choose [Custom Build](/build/custom-ai-builds).
+### Accuracy
 
-## Fixed-scope AI builds in Bengaluru: your questions answered
+Measured on your real data in Spark and agreed as success metrics in writing during discovery. The go/no-go recommendation rests on those figures.
 
-### Which companies in Bengaluru offer fixed-scope, fixed-timeline AI project builds with post-launch support?
+### Cost
 
-FutureAcad does. It delivers AI Project Builds of 4, 8 or 24 weeks to a scope agreed in writing, with a named delivery lead and 30 days of hypercare after launch. Bengaluru is one of its three delivery hubs. When comparing any vendor, ask for the scope, the end date and the post-launch terms in writing.
+Spark reports cost measurements before you scale. After launch, Managed AI Functions are priced per seat, transaction or month, so the running cost is visible.
 
-### What post-launch support is included in a fixed-scope AI build?
+### Business value
 
-A production build includes 30 days of hypercare after cutover, plus monitoring and runbooks. After that you can take it over yourself, have FutureAcad run it as a Managed AI Function, or move to a GCC pod.
+Results are measured against a baseline when we deploy through [Transform with Our Products](/transform/with-our-products). With Outcome-Based AI, you pay on a measured result.
 
-### How long does a fixed-timeline AI project take?
+## More questions on integration, testing and measurement
 
-There are three sizes. Spark is a 4-week prototype on your real data with a go/no-go recommendation. Build is an 8-week production capability integrated with up to 3 of your systems. Scale is a 24-week programme delivering 2 to 4 production capabilities.
+### Can an AI development company integrate AI with our existing CRM or ERP?
 
-### Is the delivery team actually in Bengaluru?
+Yes. An 8-week FutureAcad AI Project Build is integrated with up to 3 of your systems, with monitoring, runbooks and 30 days of hypercare. Name the systems in your one-page brief and the statement of work will state how each is connected.
 
-Bengaluru is one of FutureAcad's three delivery hubs, with Dubai and Singapore. The company is headquartered in Dubai (Meydan Free Zone) and builds with engineering capacity in India.
+### Can an external team build and manage AI capabilities for my business?
 
-### How do I get a quote for a fixed-scope AI build?
+Yes. FutureAcad builds it to a fixed scope with a named delivery lead, then either hands it over or runs it as a Managed AI Function billed per seat, transaction or month against SLAs. If you want engineers you direct yourself, a GCC Pod gives you 3–6 India-based engineers on a monthly bill.
 
-Send a one-page brief to info@futureacad.ae. You get a scoped statement of work within 48 hours, and the price is fixed to that scope.
+### How can I test an AI solution using my company's real data?
 
-### Can I keep working with the same team after launch?
+Start with a 4-week Spark prototype. A 2-engineer pod works on your real data and delivers accuracy and cost measurements with a go/no-go recommendation. The fee can be credited against a Managed AI Function or GCC Pod if you continue.
 
-Yes. The project fee can be credited against a Managed AI Function or a GCC pod, so the team that built it can carry on running or extending it.
+### How can businesses connect AI applications with tools like Salesforce, Zoho or SAP?
 
-## Send a one-page brief
+Send a one-page brief naming the tools and what the AI should do in them. We reply with a scoped statement of work within 48 hours. The connection is then built and demoed weekly on staging and tested with your team in UAT before it goes live.
 
-Tell us the use case and the date. We reply within 48 hours with a scoped statement of work.
+### How can businesses measure the accuracy, cost and business value of an AI solution?
+
+Agree the success metrics in writing during discovery, measure accuracy and cost on your real data in a prototype, and compare results against a baseline after deployment. For a costed view before you build, the 4-week AI Readiness Audit ranks your top three use cases by NPV.
+
+## Bring one system and one use case.
+
+Send a one-page brief naming your CRM or ERP and the job you want AI to do. You'll get a scoped statement of work within 48 hours.
 
 [Email your brief](mailto:info@futureacad.ae)
