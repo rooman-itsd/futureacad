@@ -1,101 +1,101 @@
 ---
-title: "AI Interviews & Shortlisting: How HireAI Works | FutureAcad"
-description: "HireAI conducts remote AI interviews, scores every answer against a rubric and shortlists candidates, while your recruiters make the final call."
+title: "AI Interviews That Shortlist Candidates Remotely | HireAI"
+description: "Can AI run interviews and shortlist candidates? HireAI scores every answer on your rubric, runs remotely in the browser, and leaves the hire to you."
 slug: "build--hireai"
 page: "/build/hireai"
-date: "2026-12-02"
-updated: "2026-12-02"
+date: "2026-12-14"
+updated: "2026-12-14"
 author: "FutureAcad"
 source: "SAIOM"
-faq: [{"question": "Can AI conduct interviews and shortlist candidates automatically?", "answer": "Yes. HireAI runs the interview, scores each answer on accuracy, depth and clarity against a structured rubric, and ranks candidates by score. You then filter the shortlist by AI score, communication score or proctoring flags and review the evidence before deciding."}, {"question": "Can an AI interview platform reduce time-to-hire?", "answer": "It removes the slowest early steps. There is no scheduling, candidates interview in parallel on their own time, and scoring and transcription happen as they answer. FutureAcad reports 10× faster hiring for HireAI. Your own result depends on role volume and how quickly your team reviews the shortlist."}, {"question": "Can candidates complete interviews remotely using an AI platform?", "answer": "Yes. Each candidate gets a private invite link and records answers in the browser, with no downloads. Remote integrity checks (face detection, gaze tracking, tab-switch monitoring and a second camera on the candidate's phone) run during the interview."}, {"question": "How can AI help HR teams screen candidates faster?", "answer": "HireAI reads resumes against the role, ranks candidates and moves the best into an AI interview. Every answer is scored against the same rubric, so recruiters spend their time on the ranked shortlist instead of reading every application and interviewing everyone first-round."}, {"question": "How can recruiters use AI without losing the human touch?", "answer": "Let AI take the repeatable work: scheduling, first-round questions, scoring and integrity checks. Recruiters keep the rubric, the evidence review, the live conversations and the final decision. Every score links to a recording and a transcript, so people can check the AI's work."}]
+faq: [{"question": "Can AI conduct interviews and shortlist candidates automatically?", "answer": "Yes, for the first round. HireAI interviews each candidate through a private link, scores every answer on accuracy, depth and clarity against your rubric, and ranks candidates by score. The shortlist is automatic. The hiring decision is not: your team reviews the recordings, transcripts and proctoring flags and decides."}, {"question": "Can an AI interview platform reduce time-to-hire?", "answer": "It can, because it removes scheduling and first-pass screening, the steps where candidates usually wait. FutureAcad reports 10× faster hiring with HireAI. Your result will depend on your hiring volume and how quickly your team reviews the shortlist."}, {"question": "Can candidates complete interviews remotely using an AI platform?", "answer": "Yes. Candidates open a private link and record their answers in the browser, on their own time, with no download. Remote integrity is covered by face detection, gaze tracking, tab-switch monitoring and a second camera on the candidate's phone. Integrity flags are raised automatically and sit beside the transcript."}, {"question": "How can AI help HR teams screen candidates faster?", "answer": "Every candidate is interviewed and scored on the same rubric, so nobody is screened by hand first. Recruiters then filter by AI score, communication score, proctoring flags or any other dimension, and use searchable transcripts to confirm a score. They read evidence for the strongest candidates instead of every application."}, {"question": "Does the AI make the hiring decision?", "answer": "No. HireAI scores, ranks and records. Your recruiters make the decision with the evidence in front of them."}]
 ---
 
-## Can AI conduct interviews and shortlist candidates?
+## Can AI interview candidates and shortlist them for you?
 
-Yes. HireAI conducts the first-round interview for you. Each candidate gets a private link and answers on their own time, from any browser, with no download. Every answer is scored on accuracy, depth and clarity against your rubric, and candidates are ranked so recruiters start from a shortlist, not a pile.
+Yes. HireAI runs the first-round interview remotely: each candidate gets a private link, answers on their own time in any browser, and every answer is scored against your rubric. Recruiters then start from a ranked shortlist instead of a pile of applications.
 
-It removes the scheduling and first-pass screening that slow hiring down. The decision stays with your people, who review the recordings, transcripts and proctoring flags behind every score.
+It shortens time-to-hire by removing the two slowest early steps, interview scheduling and first-pass screening. FutureAcad's own figure for this is 10× faster hiring. Your team still reviews the recordings, transcripts and proctoring flags and makes the final decision.
 
-## What HireAI handles, and what your recruiters still own
+## Where the time goes in first-round hiring
 
-Using AI in hiring doesn't mean losing the human touch. It moves people's time to where it counts.
+The same stage of the process, handled two ways.
 
-### AI handles: scheduling
+### Scheduling
 
-*HireAI*
+*Time-to-hire*
 
-Candidates interview through a private link when it suits them. There is no calendar back-and-forth and no interview slot to miss.
+Manual: calendar back-and-forth and missed slots. HireAI: the candidate opens a private link when it suits them.
 
-### AI handles: first-pass screening
+### First-pass screening
 
-*HireAI*
+*Screening speed*
 
-Resumes are read against the role, candidates are ranked, and the strongest move into an AI interview. Every answer is scored against the same rubric.
+Manual: a recruiter works through every applicant. HireAI: every candidate is interviewed and ranked, so the recruiter reads a shortlist.
 
-### AI handles: integrity checks
+### Consistency
 
-*HireAI*
+*Fairness of scale*
 
-Face detection, gaze tracking, tab-switch monitoring and a second phone camera raise integrity flags automatically.
+Manual: each interviewer judges differently. HireAI: every candidate is scored on accuracy, depth and clarity against the same rubric.
 
-### Recruiters own: the evidence review
+### Evidence behind a score
 
-*Your team*
+*Auditability*
 
-Scores don't replace judgement. Recruiters watch the recordings, read the searchable transcripts and weigh the proctoring flags.
+Manual: notes and memory. HireAI: searchable transcripts, recordings and proctoring flags sit beside each score, so a recruiter can check any result.
 
-### Recruiters own: the rubric and questions
+### Remote integrity
 
-*Your team*
+*Remote interviews*
 
-You pick the role and the questions, or start from a template. You decide what good looks like before anyone is scored.
+Manual: hard to verify at a distance. HireAI: face detection, gaze tracking, tab-switch monitoring and a second phone camera raise flags automatically.
 
-### Recruiters own: the conversation and the offer
+### The hiring decision
 
-*Your team*
+*Who owns it*
 
-Time saved on screening goes into live conversations with the shortlisted candidates, and into the final decision and offer.
+Manual: the recruiter decides. HireAI: the recruiter still decides, with the evidence in front of them.
 
-## Built for hiring teams that screen at volume, across locations
+## Built for hiring teams that need a shortlist, not a backlog
 
-### HR and talent teams
+### Recruiters and HR teams
 
-Teams that spend most of their week on first-round screening can screen faster by letting AI run that stage and filtering by AI score, communication score or proctoring flags.
+Spend your time on the shortlist and the conversations that matter, not on scheduling and first-pass screening.
 
-### Remote and multi-market hiring
+### Teams hiring across locations
 
-Candidates complete the interview remotely, in the browser, on their own time. HireAI works for companies hiring in India, the UAE and other markets. Tell us your region and the languages you need.
+Candidates interview remotely in the browser, with no download and no shared time slot to coordinate.
 
-### Teams with their own process
+### Teams with a process of their own
 
-If your workflow needs something different, [Custom Build](/build/custom-ai-builds) adapts the product to it. [Transform with our products](/transform/with-our-products) covers deployment, integration and user training, and measures results against a baseline.
+Need HireAI to fit your workflow or systems? [Custom Build](/build/custom-ai-builds) adapts it, and [Transform with our products](/transform/with-our-products) covers deployment, integration, training and measurement.
 
 [See Custom Build](/build/custom-ai-builds)
 
-## Straight answers on AI interviews and screening
+## Buyer questions, answered plainly
 
 ### Can AI conduct interviews and shortlist candidates automatically?
 
-Yes. HireAI runs the interview, scores each answer on accuracy, depth and clarity against a structured rubric, and ranks candidates by score. You then filter the shortlist by AI score, communication score or proctoring flags and review the evidence before deciding.
+Yes, for the first round. HireAI interviews each candidate through a private link, scores every answer on accuracy, depth and clarity against your rubric, and ranks candidates by score. The shortlist is automatic. The hiring decision is not: your team reviews the recordings, transcripts and proctoring flags and decides.
 
 ### Can an AI interview platform reduce time-to-hire?
 
-It removes the slowest early steps. There is no scheduling, candidates interview in parallel on their own time, and scoring and transcription happen as they answer. FutureAcad reports 10× faster hiring for HireAI. Your own result depends on role volume and how quickly your team reviews the shortlist.
+It can, because it removes scheduling and first-pass screening, the steps where candidates usually wait. FutureAcad reports 10× faster hiring with HireAI. Your result will depend on your hiring volume and how quickly your team reviews the shortlist.
 
 ### Can candidates complete interviews remotely using an AI platform?
 
-Yes. Each candidate gets a private invite link and records answers in the browser, with no downloads. Remote integrity checks (face detection, gaze tracking, tab-switch monitoring and a second camera on the candidate's phone) run during the interview.
+Yes. Candidates open a private link and record their answers in the browser, on their own time, with no download. Remote integrity is covered by face detection, gaze tracking, tab-switch monitoring and a second camera on the candidate's phone. Integrity flags are raised automatically and sit beside the transcript.
 
 ### How can AI help HR teams screen candidates faster?
 
-HireAI reads resumes against the role, ranks candidates and moves the best into an AI interview. Every answer is scored against the same rubric, so recruiters spend their time on the ranked shortlist instead of reading every application and interviewing everyone first-round.
+Every candidate is interviewed and scored on the same rubric, so nobody is screened by hand first. Recruiters then filter by AI score, communication score, proctoring flags or any other dimension, and use searchable transcripts to confirm a score. They read evidence for the strongest candidates instead of every application.
 
-### How can recruiters use AI without losing the human touch?
+### Does the AI make the hiring decision?
 
-Let AI take the repeatable work: scheduling, first-round questions, scoring and integrity checks. Recruiters keep the rubric, the evidence review, the live conversations and the final decision. Every score links to a recording and a transcript, so people can check the AI's work.
+No. HireAI scores, ranks and records. Your recruiters make the decision with the evidence in front of them.
 
-## See HireAI on your own roles
+## See a HireAI interview from the candidate's side
 
-Tell us about your team and the roles you hire for, and we'll set up a HireAI demo.
+Request a demo, or email info@futureacad.ae with your hiring process and we'll show how it fits.
 
-[Request a demo](mailto:info@futureacad.ae)
+[Request a HireAI demo](/build/hireai)
