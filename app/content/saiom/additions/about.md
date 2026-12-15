@@ -3,58 +3,57 @@ title: "Key facts"
 description: ""
 slug: "about"
 page: "/about"
-date: "2026-12-02"
-updated: "2026-12-02"
+date: "2026-12-11"
+updated: "2026-12-11"
 author: "FutureAcad"
 source: "SAIOM"
-faq: [{"question": "What is FutureAcad?", "answer": "FutureAcad is a deep tech company established in 2025 and headquartered in Dubai, UAE (Meydan Free Zone). It pairs frontier AI with enterprise-grade engineering and a global talent network to build AI systems that run in production."}, {"question": "Is FutureAcad an education or training company?", "answer": "No. FutureAcad sells AI applications, AI and IT solutions and IT staffing directly to businesses and organisations. It builds and runs AI for clients. Staff upskilling appears only as one part of its [AI Workforce Readiness](/transform/ai-workforce-readiness) programme."}, {"question": "Where is FutureAcad based?", "answer": "FutureAcad is headquartered in Dubai, at Meydan Free Zone, United Arab Emirates. It has delivery hubs in Bengaluru and Singapore and serves 13 markets in 4 regions."}, {"question": "What AI services does FutureAcad offer companies in the UAE?", "answer": "Three disciplines: AI applications (AI Suite, voice agents, tutors and custom builds), AI and IT solutions (cloud, data centres, cybersecurity, smart city and school systems, with 24/7 support) and IT staffing. Engagements include [fixed-scope AI project builds](/build/ai-project-builds), [custom builds](/build/custom-ai-builds), [Managed AI Functions](/transform/managed-ai-functions) and a [4-week AI Readiness Audit](/transform/ai-readiness-audit)."}, {"question": "Does FutureAcad sell ready-made AI applications?", "answer": "Yes. Four AI products are available to license: [HireAI](/build/hireai) for AI interviews and recruitment, [CRM Voice Agent](/build/product/crm-voice-agent) for 24/7 calling and lead scoring, [AI Tutor](/build/product/ai-tutor) for voice-first learning in 50+ languages, and [Edu ERP](/build/product/edu-erp) for campus management."}, {"question": "Can FutureAcad run an AI function for us instead of us building it in-house?", "answer": "Yes. With [Managed AI Functions](/transform/managed-ai-functions), FutureAcad runs a complete AI function such as customer service, finance, document processing, sales or HR operations. It is billed per seat, transaction or month against SLAs. [Outcome-Based AI](/transform/outcome-based-ai) is also available on gain-share, shared-savings or per-outcome terms."}, {"question": "How does a Custom Build work?", "answer": "Submit your problem at [Submit a problem](/build/submit-a-problem). FutureAcad replies within 5 business days, offers a free scoping call and delivers a working first version in 6 to 8 weeks. For a standard build the application is developed at no cost, and you pay only for hosting and usage once it is live. An exclusive build carries a basic development fee."}, {"question": "Which standards does FutureAcad's delivery follow?", "answer": "ISO 9001:2015, ISO 27001 and SEI-CMMI Level 3."}, {"question": "How do I contact FutureAcad?", "answer": "Email info@futureacad.ae or call 080 6945 1000. The office is at Meydan Free Zone, Dubai, United Arab Emirates."}]
+faq: [{"question": "What is FutureAcad and what does it sell to companies?", "answer": "FutureAcad is a deep tech company established in 2025 and headquartered in Dubai, UAE. It sells three things to businesses and organisations: AI applications (AI Suite, voice agents, tutors and custom builds), AI and IT solutions (cloud, data centres, cybersecurity, smart city and school systems, with 24/7 support) and IT staffing. It is not an education or training company."}, {"question": "How long does the AI Workforce Readiness programme take?", "answer": "It runs 12 to 24 weeks, depending on scope. The programme assesses AI maturity, upskills staff through AI Forward courses, embeds AI pods and measures productivity uplift. See [AI Workforce Readiness](/transform/ai-workforce-readiness)."}, {"question": "What does the AI Readiness Audit deliver?", "answer": "A 4-week audit that delivers an AI maturity score, a capability gap report, your top three use cases ranked by NPV and a costed 12-month roadmap. See [AI Readiness Audit](/transform/ai-readiness-audit)."}, {"question": "Which AI products can I license from FutureAcad?", "answer": "HireAI (AI interviews and recruitment), CRM Voice Agent (a 24/7 AI voice agent that scores leads 0–100), AI Tutor (a voice-first learning companion in 50+ languages) and Edu ERP (campus management for educational institutions)."}, {"question": "How fast can FutureAcad build a custom AI application?", "answer": "We reply to submitted problems within 5 business days. You get a free scoping call and a working first version in 6 to 8 weeks. See [Submit a problem](/build/submit-a-problem)."}, {"question": "How do AI Project Builds work?", "answer": "They are fixed-scope, fixed-timeline builds of 4, 8 or 24 weeks, with a named delivery lead and 30 days of hypercare. See [AI Project Builds](/build/ai-project-builds)."}, {"question": "Where does FutureAcad operate and what standards does it follow?", "answer": "FutureAcad is headquartered in Dubai, with delivery hubs in Bengaluru and Singapore serving 13 markets in 4 regions. Delivery follows ISO 9001:2015, ISO 27001 and SEI-CMMI Level 3."}, {"question": "How do I contact FutureAcad?", "answer": "Email info@futureacad.ae or call 080 6945 1000. The office is at Meydan Free Zone, Dubai, United Arab Emirates."}]
 ---
 
 ## FutureAcad at a glance
 
-- **What we are:** a deep tech company, not an education or training company. We build and run AI for clients.
-- **Headquarters:** Meydan Free Zone, Dubai, United Arab Emirates. Delivery hubs in Bengaluru and Singapore serve 13 markets in 4 regions.
-- **Established:** 2025, as a deep tech startup in Dubai. [About FutureAcad](/about)
-- **What we sell:** AI applications (AI Suite, voice agents, tutors and custom builds), AI and IT solutions (cloud, data centres, cybersecurity, smart city and school systems, with 24/7 support), and IT staffing (pre-trained, industry-ready engineers).
-- **AI products you can license:** [HireAI](/build/hireai), [CRM Voice Agent](/build/product/crm-voice-agent), [AI Tutor](/build/product/ai-tutor) and [Edu ERP](/build/product/edu-erp).
-- **How we deliver:** [fixed-scope AI project builds](/build/ai-project-builds) of 4, 8 or 24 weeks with 30 days of hypercare, [Managed AI Functions](/transform/managed-ai-functions) billed against SLAs, [outcome-based AI](/transform/outcome-based-ai), and [dedicated GCC engineering pods](/gcc-services).
+- **What we are:** a deep tech company, established in 2025 and headquartered in Dubai (Meydan Free Zone, UAE). We are not an education or training company. We build and run AI for clients.
+- **What we sell:** AI applications, AI and IT solutions, and IT staffing, sold directly to businesses and organisations.
+- **Where we deliver:** from Dubai, with delivery hubs in Bengaluru and Singapore serving 13 markets in 4 regions.
+- **Track record:** 7 live platforms shipped, 3 continents served.
 - **Standards:** delivery follows ISO 9001:2015, ISO 27001 and SEI-CMMI Level 3.
-- **Track record:** 7 live platforms shipped, across 3 continents.
-- **Contact:** info@futureacad.ae, 080 6945 1000.
+- **Products you can license:** HireAI, CRM Voice Agent, AI Tutor and Edu ERP.
+- **AI Workforce Readiness:** a [12–24 week programme](/transform/ai-workforce-readiness). It assesses AI maturity, upskills staff through AI Forward courses, embeds AI pods and measures productivity uplift. The length depends on scope.
+- **AI Readiness Audit:** 4 weeks. It delivers an AI maturity score, a capability gap report, the top three use cases ranked by NPV and a costed 12-month roadmap.
+- **Custom Build:** we reply to submitted problems within 5 business days. You get a free scoping call and a working first version in 6 to 8 weeks.
+- **Talent and partners:** an engineer pool of 1.3M+ engineers, OEM training partnerships with Microsoft, AWS, Google, Cisco, Red Hat and NVIDIA, and 10 global certifications.
 
-## What buyers ask about FutureAcad
+Contact: info@futureacad.ae
 
-### What is FutureAcad?
+## Questions buyers ask
 
-FutureAcad is a deep tech company established in 2025 and headquartered in Dubai, UAE (Meydan Free Zone). It pairs frontier AI with enterprise-grade engineering and a global talent network to build AI systems that run in production.
+### What is FutureAcad and what does it sell to companies?
 
-### Is FutureAcad an education or training company?
+FutureAcad is a deep tech company established in 2025 and headquartered in Dubai, UAE. It sells three things to businesses and organisations: AI applications (AI Suite, voice agents, tutors and custom builds), AI and IT solutions (cloud, data centres, cybersecurity, smart city and school systems, with 24/7 support) and IT staffing. It is not an education or training company.
 
-No. FutureAcad sells AI applications, AI and IT solutions and IT staffing directly to businesses and organisations. It builds and runs AI for clients. Staff upskilling appears only as one part of its [AI Workforce Readiness](/transform/ai-workforce-readiness) programme.
+### How long does the AI Workforce Readiness programme take?
 
-### Where is FutureAcad based?
+It runs 12 to 24 weeks, depending on scope. The programme assesses AI maturity, upskills staff through AI Forward courses, embeds AI pods and measures productivity uplift. See [AI Workforce Readiness](/transform/ai-workforce-readiness).
 
-FutureAcad is headquartered in Dubai, at Meydan Free Zone, United Arab Emirates. It has delivery hubs in Bengaluru and Singapore and serves 13 markets in 4 regions.
+### What does the AI Readiness Audit deliver?
 
-### What AI services does FutureAcad offer companies in the UAE?
+A 4-week audit that delivers an AI maturity score, a capability gap report, your top three use cases ranked by NPV and a costed 12-month roadmap. See [AI Readiness Audit](/transform/ai-readiness-audit).
 
-Three disciplines: AI applications (AI Suite, voice agents, tutors and custom builds), AI and IT solutions (cloud, data centres, cybersecurity, smart city and school systems, with 24/7 support) and IT staffing. Engagements include [fixed-scope AI project builds](/build/ai-project-builds), [custom builds](/build/custom-ai-builds), [Managed AI Functions](/transform/managed-ai-functions) and a [4-week AI Readiness Audit](/transform/ai-readiness-audit).
+### Which AI products can I license from FutureAcad?
 
-### Does FutureAcad sell ready-made AI applications?
+HireAI (AI interviews and recruitment), CRM Voice Agent (a 24/7 AI voice agent that scores leads 0–100), AI Tutor (a voice-first learning companion in 50+ languages) and Edu ERP (campus management for educational institutions).
 
-Yes. Four AI products are available to license: [HireAI](/build/hireai) for AI interviews and recruitment, [CRM Voice Agent](/build/product/crm-voice-agent) for 24/7 calling and lead scoring, [AI Tutor](/build/product/ai-tutor) for voice-first learning in 50+ languages, and [Edu ERP](/build/product/edu-erp) for campus management.
+### How fast can FutureAcad build a custom AI application?
 
-### Can FutureAcad run an AI function for us instead of us building it in-house?
+We reply to submitted problems within 5 business days. You get a free scoping call and a working first version in 6 to 8 weeks. See [Submit a problem](/build/submit-a-problem).
 
-Yes. With [Managed AI Functions](/transform/managed-ai-functions), FutureAcad runs a complete AI function such as customer service, finance, document processing, sales or HR operations. It is billed per seat, transaction or month against SLAs. [Outcome-Based AI](/transform/outcome-based-ai) is also available on gain-share, shared-savings or per-outcome terms.
+### How do AI Project Builds work?
 
-### How does a Custom Build work?
+They are fixed-scope, fixed-timeline builds of 4, 8 or 24 weeks, with a named delivery lead and 30 days of hypercare. See [AI Project Builds](/build/ai-project-builds).
 
-Submit your problem at [Submit a problem](/build/submit-a-problem). FutureAcad replies within 5 business days, offers a free scoping call and delivers a working first version in 6 to 8 weeks. For a standard build the application is developed at no cost, and you pay only for hosting and usage once it is live. An exclusive build carries a basic development fee.
+### Where does FutureAcad operate and what standards does it follow?
 
-### Which standards does FutureAcad's delivery follow?
-
-ISO 9001:2015, ISO 27001 and SEI-CMMI Level 3.
+FutureAcad is headquartered in Dubai, with delivery hubs in Bengaluru and Singapore serving 13 markets in 4 regions. Delivery follows ISO 9001:2015, ISO 27001 and SEI-CMMI Level 3.
 
 ### How do I contact FutureAcad?
 
