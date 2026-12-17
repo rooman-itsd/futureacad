@@ -1,103 +1,120 @@
 ---
-title: "AI Integration with CRM and ERP, Built and Run | FutureAcad"
-description: "FutureAcad, a Dubai AI company, builds AI into your CRM or ERP and can run it for you. Voice agents answer calls 24/7. Fixed scope, proposal in 48 hours."
+title: "AI Integration with Your CRM or ERP | FutureAcad"
+description: "Can an external team connect AI to your CRM or ERP, test it on your real data and run it? FutureAcad's 4-week Spark, 8-week Build and managed functions."
 slug: "build--ai-project-builds"
 page: "/build/ai-project-builds"
-date: "2026-12-14"
-updated: "2026-12-14"
+date: "2026-12-17"
+updated: "2026-12-17"
 author: "FutureAcad"
 source: "SAIOM"
-faq: [{"question": "Can an AI development company integrate AI with our existing CRM or ERP?", "answer": "Yes. An 8-week Build connects a production AI capability to up to 3 of your systems, with monitoring and 30 days of hypercare. Name your CRM or ERP (Salesforce, Zoho, SAP or another) in your one-page brief, and the statement of work states how each connection is made. We reply within 48 hours."}, {"question": "Can an external team build and manage AI capabilities for my business?", "answer": "Yes. FutureAcad builds the capability to a fixed scope and timeline with a named delivery lead. It can then run it as a Managed AI Function, billed per seat, transaction or month against outcome SLAs. Covered functions include customer service, finance ops, document processing, sales ops and HR ops."}, {"question": "How can AI agents automate business tasks and workflows?", "answer": "An agent takes over a defined, repeatable task and works inside the systems you already use. The CRM Voice Agent handles calls and lead scoring, and HireAI scores and shortlists candidates against a rubric. A Build can automate a workflow specific to you. Start with one task that has a clear measure of success."}, {"question": "How can an AI agent answer customer calls and WhatsApp messages for my company?", "answer": "For calls, the CRM Voice Agent answers and makes them 24/7, scores leads 0–100, logs every call in your CRM and transfers to an AI or human agent. If you also want WhatsApp or another messaging channel, say so in your one-page brief. The statement of work then confirms what is in scope before you commit."}, {"question": "How do I start, and how fast will I see something working?", "answer": "Send a one-page brief and you get a scoped statement of work within 48 hours. A 4-week Spark prototype runs on your real data and ends with accuracy and cost measurements and a go/no-go recommendation. Not sure what to build? Start with the 4-week AI Readiness Audit."}]
+faq: [{"question": "Can an AI development company integrate AI with our existing CRM or ERP?", "answer": "Yes. FutureAcad's 8-week Build connects a production AI capability to up to 3 of your systems. Name your CRM or ERP in the one-page brief, and the statement of work states how each system is connected."}, {"question": "Can an external team build and manage AI capabilities for my business?", "answer": "Yes. We build it as a fixed-scope project with a named delivery lead. After launch you get 30 days of hypercare, then either handover or a Managed AI Function that runs it for you against SLAs. The project fee can be credited against a Managed AI Function or GCC Pod."}, {"question": "How can AI agents automate business tasks and workflows?", "answer": "An agent takes over a repeatable task and records what it did in your systems. The CRM Voice Agent, for example, makes and receives calls 24/7, scores leads 0-100, logs each call in your CRM and transfers to an AI or human agent when needed."}, {"question": "How can I test an AI solution using my company's real data?", "answer": "Start with Spark. A 2-engineer pod builds a working prototype on your real data in 4 weeks and measures accuracy and cost. You get a go/no-go recommendation, so you only fund a production build if the results justify it."}, {"question": "How quickly will I hear back?", "answer": "Send a one-page brief and you get a scoped statement of work within 48 hours. Email info@futureacad.ae."}]
 ---
 
-## Yes: we build the agent, wire it into your systems, and can run it
+## Yes. We build it, connect it, test it on your data and can run it.
 
-FutureAcad connects AI to the CRM or ERP you already use, such as Salesforce, Zoho or SAP, and can operate the result for you. An AI agent automates a defined task: it reads from and writes to your systems, then hands over to a person when it should.
+An external team can build AI into your CRM or ERP and keep it running. FutureAcad does both: a fixed-scope **AI Project Build** connects a production AI capability to up to 3 of your systems, and a **Managed AI Function** runs it afterwards against SLAs.
 
-For calls, the **CRM Voice Agent** answers and makes calls 24/7, scores leads 0–100, logs each call in your CRM and transfers to an AI or human agent. If you'd rather not run it yourself, a **Managed AI Function** is billed per seat, transaction or month against outcome SLAs.
+To test before you commit, start with **Spark**: a 4-week prototype on your real data, ending in accuracy and cost measurements and a go/no-go recommendation.
 
-## Which FutureAcad route automates what
+AI agents take on repeatable work such as answering and making calls, scoring leads, logging records and handing over to a person. Not a demo. A system your team uses.
 
-Match the task you want off your team's desk to the service that handles it.
+## How to test an AI solution on your real data
 
-### Answer and place customer calls
+1. **Send a one-page brief**: Describe the task and name your CRM or ERP (Salesforce, Zoho, SAP or another). A scoped statement of work comes back within 48 hours.
+2. **Share a data sample**: Spark starts with a data assessment and success metrics agreed in writing, so everyone knows what 'working' means before the build begins.
+3. **Build on your real data**: A 2-engineer pod works for 4 weeks on your own records, not a generic dataset.
+4. **Read the numbers**: You get accuracy and cost measurements and a go/no-go recommendation. Commit to production only if the numbers justify it.
+5. **Move to production, or stop**: If it's a go, the 8-week Build integrates up to 3 of your systems, with monitoring, runbooks and 30 days of hypercare.
 
-*Ready product*
+## Which FutureAcad route answers which question
 
-The CRM Voice Agent works around the clock, scores each lead 0–100, logs the call in your CRM and transfers to an AI or human agent.
+Pick by what you need to happen, not by product name.
 
-[See the CRM Voice Agent](/build/product/crm-voice-agent)
+### Test whether AI works on our data
 
-### Automate a workflow across your CRM or ERP
+*Spark · 4 weeks*
 
-*Project build*
+Spark, 4 weeks: a prototype on your real data with accuracy and cost measurements and a go/no-go call.
 
-A fixed-scope Build connects the agent to your systems, with the exact connections written into the statement of work.
+[See AI Project Builds](/build/ai-project-builds)
 
-[Send a one-page brief](/build/ai-project-builds)
+### Connect AI to our CRM or ERP
 
-### Have a whole function run for you
+*Build · 8 weeks*
 
-*Managed AI Function*
+Build, 8 weeks: a production capability integrated with up to 3 of your systems, with monitoring and 30 days of hypercare.
 
-FutureAcad runs customer service, finance ops, document processing, sales ops or HR ops against outcome SLAs.
+[See AI Project Builds](/build/ai-project-builds)
+
+### Have someone else run it
+
+*Managed*
+
+Managed AI Functions: customer service, finance, document processing, sales or HR run for you, billed per seat, transaction or month against outcome SLAs.
 
 [See Managed AI Functions](/transform/managed-ai-functions)
 
-### Screen and shortlist candidates
+### Automate calls and lead follow-up
 
-*Ready product*
+*Ready-made product*
 
-HireAI scores candidates against a rubric, with proctoring, recording, transcription and shortlisting.
+CRM Voice Agent: makes and receives calls 24/7, scores leads 0-100, logs each call in your CRM and transfers to an AI or human agent.
 
-[See HireAI](/build/hireai)
+[See CRM Voice Agent](/build/product/crm-voice-agent)
 
-### A standard app, built free
+### Pay on results
 
-*Custom Build*
+*Outcome-based*
 
-Custom Build designs and develops it at no cost. You pay only for hosting and usage once live, with a first version in 6 to 8 weeks.
+Outcome-Based AI: gain-share, shared-savings or per-outcome pricing over a 6-12 month commitment, paid on measured business results.
 
-[See Custom Build](/build/custom-ai-builds)
+[See Outcome-Based AI](/transform/outcome-based-ai)
 
-### Not sure what to automate first
+### Not sure where AI fits
 
-*Audit*
+*Audit · 4 weeks*
 
-The 4-week AI Readiness Audit returns a maturity score, a gap report, the top three use cases and a 12-month roadmap.
+AI Readiness Audit: 4 weeks, with a maturity score, gap report, top three use cases ranked by NPV and a 12-month roadmap.
 
-[See the AI Readiness Audit](/transform/ai-readiness-audit)
+[See the audit](/transform/ai-readiness-audit)
 
-## Built for teams that want it working, not demonstrated
+## What to have ready, and who this suits
 
-This route fits organisations with a clear use case, data they can reach and a date to hit. It also fits those who want one partner to build the AI and then operate it. Operations, sales, customer service, finance and HR teams are typical owners.
+### Good fit
 
-If you want a team you direct daily, look at [GCC Services](/gcc-services) instead.
+- **A clear use case**: One task or workflow you can describe in a page, such as qualifying leads or handling inbound calls.
+- **Accessible data and a named system**: Your CRM or ERP is identified and we can reach a data sample to test on.
+- **A date to commit to**: You want a fixed scope and finish line, with weekly demos while it's built.
 
-## Straight answers on AI, your CRM and your calls
+### Pick another route
+
+- **You want it run, not just built**: Choose a Managed AI Function instead of handing over after hypercare.
+- **You want engineers you direct daily**: Choose a dedicated GCC pod instead of a fixed-scope project.
+
+## Buyer questions, answered plainly
 
 ### Can an AI development company integrate AI with our existing CRM or ERP?
 
-Yes. An 8-week Build connects a production AI capability to up to 3 of your systems, with monitoring and 30 days of hypercare. Name your CRM or ERP (Salesforce, Zoho, SAP or another) in your one-page brief, and the statement of work states how each connection is made. We reply within 48 hours.
+Yes. FutureAcad's 8-week Build connects a production AI capability to up to 3 of your systems. Name your CRM or ERP in the one-page brief, and the statement of work states how each system is connected.
 
 ### Can an external team build and manage AI capabilities for my business?
 
-Yes. FutureAcad builds the capability to a fixed scope and timeline with a named delivery lead. It can then run it as a Managed AI Function, billed per seat, transaction or month against outcome SLAs. Covered functions include customer service, finance ops, document processing, sales ops and HR ops.
+Yes. We build it as a fixed-scope project with a named delivery lead. After launch you get 30 days of hypercare, then either handover or a Managed AI Function that runs it for you against SLAs. The project fee can be credited against a Managed AI Function or GCC Pod.
 
 ### How can AI agents automate business tasks and workflows?
 
-An agent takes over a defined, repeatable task and works inside the systems you already use. The CRM Voice Agent handles calls and lead scoring, and HireAI scores and shortlists candidates against a rubric. A Build can automate a workflow specific to you. Start with one task that has a clear measure of success.
+An agent takes over a repeatable task and records what it did in your systems. The CRM Voice Agent, for example, makes and receives calls 24/7, scores leads 0-100, logs each call in your CRM and transfers to an AI or human agent when needed.
 
-### How can an AI agent answer customer calls and WhatsApp messages for my company?
+### How can I test an AI solution using my company's real data?
 
-For calls, the CRM Voice Agent answers and makes them 24/7, scores leads 0–100, logs every call in your CRM and transfers to an AI or human agent. If you also want WhatsApp or another messaging channel, say so in your one-page brief. The statement of work then confirms what is in scope before you commit.
+Start with Spark. A 2-engineer pod builds a working prototype on your real data in 4 weeks and measures accuracy and cost. You get a go/no-go recommendation, so you only fund a production build if the results justify it.
 
-### How do I start, and how fast will I see something working?
+### How quickly will I hear back?
 
-Send a one-page brief and you get a scoped statement of work within 48 hours. A 4-week Spark prototype runs on your real data and ends with accuracy and cost measurements and a go/no-go recommendation. Not sure what to build? Start with the 4-week AI Readiness Audit.
+Send a one-page brief and you get a scoped statement of work within 48 hours. Email info@futureacad.ae.
 
-## Tell us the task. We'll scope the agent.
+## Send the brief. Get a scope in 48 hours.
 
-Send a one-page brief naming your CRM or ERP and the task you want automated. You get a scoped statement of work within 48 hours.
+One page: the task, your CRM or ERP, and the date you're working to.
 
 [Send a one-page brief](/build/ai-project-builds)
