@@ -1,105 +1,109 @@
 ---
-title: "AI Calling Agent: Follow-Ups, Transfers, Objections"
-description: "Can an AI calling agent follow up, handle objections, qualify leads and transfer to a human? How FutureAcad's CRM Voice Agent does it, and where it stops."
+title: "AI Calling Agent for Lead Follow-Up and Qualification"
+description: "An AI calling agent that follows up, qualifies leads 0–100, handles objections and hands off to your team. Pilot with 500 leads. Built by FutureAcad, Dubai."
 slug: "build--product--crm-voice-agent"
 page: "/build/product/crm-voice-agent"
-date: "2026-12-14"
-updated: "2026-12-14"
+date: "2026-12-18"
+updated: "2026-12-18"
 author: "FutureAcad"
 source: "SAIOM"
-faq: [{"question": "Can AI make follow-up calls to leads automatically?", "answer": "Yes. Retry logic re-dials leads who didn't answer, and an AI-to-AI transfer can run the follow-up after a first conversation. Each attempt is logged in your CRM, so nobody chases the same lead twice."}, {"question": "Can a voice agent transfer a call to a human when needed?", "answer": "Yes. It transfers to a counsellor, closer or expert when the lead is ready. You set the transfer rule in the script and goals step, and the call is logged in your CRM."}, {"question": "Can an AI calling agent handle large lead lists?", "answer": "Yes. Parallel dialling runs many calls at once, throttling sets the pace and SIP provider selection chooses the carrier route. We don't publish a call-volume cap, so send us your list size and we will scope it."}, {"question": "Can an AI calling agent qualify leads before passing them to sales?", "answer": "Yes. Each call ends with a 0–100 score, an automatic CRM status update and an AI summary. Your sales team sees which leads are worth a call."}, {"question": "Can an AI phone agent handle customer objections?", "answer": "Yes. It responds to objections on the call, working from the script and goals you set. When a conversation needs a person, the transfer rule hands it over."}, {"question": "How do we test it before committing to a full rollout?", "answer": "Start with a pilot of 500 leads. You measure contact-rate uplift and qualified-lead yield before scaling."}]
+faq: [{"question": "Can AI make follow-up calls to leads automatically?", "answer": "Yes. Retry logic re-dials leads who didn't answer, and every attempt and outcome is written back to your CRM. After a lead has spoken to the agent, an AI-to-AI transfer can run the follow-up conversation."}, {"question": "Can an AI calling agent handle large lead lists?", "answer": "Yes. Parallel dialling runs many calls at once, throttling sets the pace, SIP provider selection chooses the carrier route and compliance settings keep campaigns within your region's calling rules. FutureAcad doesn't publish a call-volume cap, so tell us your list size at info@futureacad.ae and we'll scope it."}, {"question": "Can an AI calling agent qualify leads before passing them to sales?", "answer": "Yes. Each call ends with a 0–100 score, an automatic CRM status update and an AI summary. When the lead is ready, the call transfers to a person, such as a counsellor, closer or expert, or to another AI agent."}, {"question": "Can an AI phone agent handle customer objections?", "answer": "Yes. It handles objections on the call, working from the script and goals you set. You decide what it asks and when it transfers to a person. Real-time moderation scores toxicity, ends calls automatically when needed and logs incidents."}, {"question": "How can an AI voice agent make and receive calls for my business?", "answer": "Connect your CRM so leads and outcomes sync both ways, set the script and goals, then pilot with 500 leads and measure contact rate and qualified-lead yield. Once the pilot proves out, scale up campaigns that run 24/7, outbound and inbound."}, {"question": "What if the agent needs to work differently for us?", "answer": "Custom Build adapts a product to your workflow. FutureAcad replies to submitted problems within 5 business days with a free scoping call."}]
 ---
 
-## Yes: it follows up, qualifies, handles objections and hands over
+## Yes: it calls, follows up, qualifies and hands over.
 
-CRM Voice Agent calls leads automatically, around the clock. It scores each one from 0 to 100 and handles objections within the script and goals you set. When a lead is ready, it transfers the call to a person or to another AI agent.
+CRM Voice Agent makes and receives calls around the clock. It re-dials leads who didn't answer, scores each one from 0 to 100, handles objections against the script you set, and passes the call to a person or another AI agent when the lead is ready.
 
-Every attempt and outcome is written back to your CRM. Your sales team only speaks to leads that have already been qualified.
+It works through large lists with parallel dialling and throttling. Every attempt and outcome is written back to your CRM, so your team picks up conversations that are already qualified.
 
-## Who does what, from first dial to closed deal
+## Manual dialling or CRM Voice Agent?
 
-You decide the hand-over rules in the script and goals step. This is how the work splits.
+The difference isn't speed alone. It's what happens to every lead after the first ring.
 
-### The agent: first contact and follow-up
+### Follow-up
 
-*AI agent*
+*Manual dialling*
 
-Dials outbound lists and answers inbound calls. Re-dials leads who did not pick up, and runs follow-up conversations through an AI-to-AI transfer.
+Follow-ups depend on someone remembering, and on who is at their desk.
 
-### The agent: qualification
+### Follow-up
 
-*AI agent*
+*CRM Voice Agent*
 
-Asks your qualifying questions, responds to objections, ends each call with a 0–100 score, and writes an AI summary to the CRM.
+Retry logic re-dials leads who didn't pick up. Once a lead has spoken to the agent, an AI-to-AI transfer can run the follow-up conversation.
 
-### The hand-over: to a person
+### Qualification
 
-*Transfer*
+*Manual dialling*
 
-When the lead meets your transfer rule, the call goes live to a counsellor, closer or expert. They start with the summary, not a cold lead.
+Notes vary by caller. Qualified and unqualified leads reach sales mixed together.
 
-### Your team: conversations that need a person
+### Qualification
 
-*Your team*
+*CRM Voice Agent*
 
-Your people take the ready leads and the conversations you choose to keep human. They no longer spend time dialling lists or chasing no-answers.
+Every call ends with a 0–100 score, an automatic CRM status update and an AI summary, so sales starts with the best leads.
 
-## What to know before you start
+### Large lists
 
-- **Language:** it is optimised for Indian English telephony. For other markets or languages, including UAE teams, tell us your market and we will confirm fit before you commit.
-- **Volume:** we don't publish a call-volume cap. Parallel dialling and throttling are built for large lists, so send us your list size and we will scope it.
-- **Objections:** the agent works from the script and goals you set. Anything outside them is what the transfer rule is for.
-- **Compliance:** campaign compliance settings keep calling within your region's rules. You set the rules for your campaign.
+*Manual dialling*
 
-## Built for teams with more leads than call hours
+Capacity is capped by headcount and working hours.
 
-### Sales teams with large lead lists
+### Large lists
 
-Leads go cold while reps work through the list by hand. The agent works the whole list in parallel and passes up only the ready ones.
+*CRM Voice Agent*
 
-### Admissions and counselling teams
+Parallel dialling, throttling, SIP provider selection and compliance settings run campaigns around the clock. No call-volume cap is published, so share your list size and we'll scope it.
 
-Hand-over to a counsellor is a built-in transfer path, so staff speak only to leads who are ready.
+### Record-keeping
 
-### Teams that need calls answered after hours
+*CRM Voice Agent*
 
-Inbound and outbound both run 24/7, and every call is logged to the CRM.
+Every call is logged in your CRM automatically, so nobody chases the same lead twice.
 
-## From question to first calls
+## Built for teams with more leads than hours.
 
-1. **Tell us your market, languages and call volume**: Email info@futureacad.ae and we confirm fit before anything is built.
-2. **Pilot with 500 leads**: Measure contact-rate uplift and qualified-lead yield against your current process.
-3. **Adapt it if your workflow is different**: [Custom Build](/build/custom-ai-builds) adapts a product to your workflow. It replies to submitted problems within 5 business days, with a free scoping call.
-4. **Scale the campaigns**: Run campaigns in parallel once the pilot numbers hold.
+It suits sales and admissions teams that hold long lead lists and want humans spending time only on ready buyers: the counsellor, the closer or the expert.
 
-## Questions buyers ask about AI calling agents
+- **Best fit:** teams calling in Indian English, where the agent is optimised for telephony.
+- **Check first:** if you call in other languages or markets, such as the UAE, email info@futureacad.ae with your market, languages and call volume and we'll confirm fit before you commit.
+- **Not a black box:** you set what the agent asks and when it transfers, and moderation scores toxicity and logs incidents.
+
+## The numbers behind the pilot
+
+- **500** leads in the starting pilot, measuring contact rate and qual
+- **0–100** automatic lead score after every call
+- **24/7** outbound and inbound calling
+
+## What buyers ask about AI calling agents
 
 ### Can AI make follow-up calls to leads automatically?
 
-Yes. Retry logic re-dials leads who didn't answer, and an AI-to-AI transfer can run the follow-up after a first conversation. Each attempt is logged in your CRM, so nobody chases the same lead twice.
-
-### Can a voice agent transfer a call to a human when needed?
-
-Yes. It transfers to a counsellor, closer or expert when the lead is ready. You set the transfer rule in the script and goals step, and the call is logged in your CRM.
+Yes. Retry logic re-dials leads who didn't answer, and every attempt and outcome is written back to your CRM. After a lead has spoken to the agent, an AI-to-AI transfer can run the follow-up conversation.
 
 ### Can an AI calling agent handle large lead lists?
 
-Yes. Parallel dialling runs many calls at once, throttling sets the pace and SIP provider selection chooses the carrier route. We don't publish a call-volume cap, so send us your list size and we will scope it.
+Yes. Parallel dialling runs many calls at once, throttling sets the pace, SIP provider selection chooses the carrier route and compliance settings keep campaigns within your region's calling rules. FutureAcad doesn't publish a call-volume cap, so tell us your list size at info@futureacad.ae and we'll scope it.
 
 ### Can an AI calling agent qualify leads before passing them to sales?
 
-Yes. Each call ends with a 0–100 score, an automatic CRM status update and an AI summary. Your sales team sees which leads are worth a call.
+Yes. Each call ends with a 0–100 score, an automatic CRM status update and an AI summary. When the lead is ready, the call transfers to a person, such as a counsellor, closer or expert, or to another AI agent.
 
 ### Can an AI phone agent handle customer objections?
 
-Yes. It responds to objections on the call, working from the script and goals you set. When a conversation needs a person, the transfer rule hands it over.
+Yes. It handles objections on the call, working from the script and goals you set. You decide what it asks and when it transfers to a person. Real-time moderation scores toxicity, ends calls automatically when needed and logs incidents.
 
-### How do we test it before committing to a full rollout?
+### How can an AI voice agent make and receive calls for my business?
 
-Start with a pilot of 500 leads. You measure contact-rate uplift and qualified-lead yield before scaling.
+Connect your CRM so leads and outcomes sync both ways, set the script and goals, then pilot with 500 leads and measure contact rate and qualified-lead yield. Once the pilot proves out, scale up campaigns that run 24/7, outbound and inbound.
 
-## See it work on your own leads
+### What if the agent needs to work differently for us?
 
-Tell us your market, languages and call volume, and we will confirm fit and scope a 500-lead pilot.
+Custom Build adapts a product to your workflow. FutureAcad replies to submitted problems within 5 business days with a free scoping call.
 
-[Request a demo](/build/product/crm-voice-agent)
+## Start with 500 leads. Keep what works.
+
+Tell us your market, languages and list size, and we'll confirm fit and scope the pilot.
+
+[Request a CRM Voice Agent demo](/build/product/crm-voice-agent)
