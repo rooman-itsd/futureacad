@@ -66,10 +66,13 @@ def read_leads(config_class):
 
 @pytest.fixture
 def csrf(client):
-    """Render the contact page to seed a session, and return its CSRF token."""
-    html = client.get("/contact").get_data(as_text=True)
+    """Render a page that still has a native form to seed a session, and return its CSRF token.
+
+    /contact now embeds the Marketing Plus form, so it no longer carries a token.
+    """
+    html = client.get("/build/apply-intern").get_data(as_text=True)
     match = CSRF_META_RE.search(html)
-    assert match, "contact page did not render a data-csrf token"
+    assert match, "form page did not render a data-csrf token"
     return match.group(1)
 
 
