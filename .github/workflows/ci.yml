@@ -103,8 +103,8 @@ jobs:
           code=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8000/nope)
           [ "$code" = "404" ] || fail=1
 
-          # Full contact round-trip: fetch CSRF, submit, expect it stored.
-          tok=$(curl -s -c /tmp/j http://127.0.0.1:8000/contact \
+          # Full contact-API round-trip (via a page with a native form; /contact embeds Marketing Plus): fetch CSRF, submit, expect it stored.
+          tok=$(curl -s -c /tmp/j http://127.0.0.1:8000/build/apply-intern \
                 | grep -oE 'data-csrf="[^"]+' | sed 's/data-csrf="//')
           body=$(curl -s -b /tmp/j -X POST http://127.0.0.1:8000/api/contact \
                  -H 'Content-Type: application/json' -H "X-CSRFToken: $tok" \
