@@ -6,7 +6,7 @@ date: "2026-12-23"
 updated: "2026-12-23"
 author: "FutureAcad"
 source: "SAIOM"
-faq: [{"question": "Does an AI voice calling platform support Arabic and English?", "answer": "FutureAcad's published CRM Voice Agent description does not list its languages, so we do not claim them here. Email [info@futureacad.ae](mailto:info@futureacad.ae) with the languages you need and we will confirm what the agent handles today."}, {"question": "How can an AI voice agent make and receive calls for my business?", "answer": "The CRM Voice Agent answers inbound calls and places outbound calls 24/7. It scores leads from 0 to 100, logs each call in your CRM and transfers to an AI agent or a person."}, {"question": "Can the AI agent answer WhatsApp messages too?", "answer": "WhatsApp is not listed as a CRM Voice Agent feature. You can ask us to scope it as a [custom build](/build/custom-ai-builds), which is free to build on a standard build, with a first version in 6 to 8 weeks."}, {"question": "What happens when the AI cannot handle a call?", "answer": "The agent transfers the call to an AI agent or a person."}, {"question": "Will calls show up in my CRM?", "answer": "Yes. The CRM Voice Agent logs calls in your CRM."}, {"question": "What does it cost?", "answer": "The CRM Voice Agent has no published price. For a custom build, development is free on a standard build and you pay monthly hosting and usage after go-live. Exclusive builds carry a basic development fee."}, {"question": "Where is FutureAcad based?", "answer": "FutureAcad is a deep tech startup established in 2025 in Meydan Free Zone, Dubai, United Arab Emirates. It serves 3 continents."}]
+faq: [{"question": "Does an AI voice calling platform support Arabic and English?", "answer": "Yes. The CRM Voice Agent speaks thirteen languages, from English, Arabic and Hindi to Spanish, Japanese and Mandarin, with auto-detect, so it can answer in the language the caller is speaking. Email [info@futureacad.ae](mailto:info@futureacad.ae) with the languages you need and we will confirm them for your use case."}, {"question": "How can an AI voice agent make and receive calls for my business?", "answer": "The CRM Voice Agent answers inbound calls and places outbound calls 24/7. It scores leads from 0 to 100, logs each call in your CRM and transfers to an AI agent or a person."}, {"question": "Can the AI agent answer WhatsApp messages too?", "answer": "WhatsApp is not listed as a CRM Voice Agent feature. You can ask us to scope it as a [custom build](/build/custom-ai-builds), which is free to build on a standard build, with a first version in 6 to 8 weeks."}, {"question": "What happens when the AI cannot handle a call?", "answer": "The agent transfers the call to an AI agent or a person."}, {"question": "Will calls show up in my CRM?", "answer": "Yes. The CRM Voice Agent logs calls in your CRM."}, {"question": "What does it cost?", "answer": "The CRM Voice Agent has no published price. For a custom build, development is free on a standard build and you pay monthly hosting and usage after go-live. Exclusive builds carry a basic development fee."}, {"question": "Where is FutureAcad based?", "answer": "FutureAcad is a deep tech startup established in 2025 in Meydan Free Zone, Dubai, United Arab Emirates. It serves 3 continents."}]
 ---
 
 ## An AI voice agent that *makes and receives* your calls
@@ -42,9 +42,9 @@ Details are on the [CRM Voice Agent page](/build/product/crm-voice-agent).
 
 ## Does an AI voice calling platform support Arabic and English?
 
-Buyers in the UAE are right to ask this before anything else. FutureAcad's published product description for the CRM Voice Agent covers 24/7 calling, lead scoring, CRM logging and transfers. It does not list a language set, so we will not claim one here.
+Buyers in the UAE are right to ask this before anything else. Yes: the CRM Voice Agent speaks thirteen languages, from English, Arabic and Hindi to Spanish, Japanese and Mandarin, with auto-detect, so it can answer in the language the caller is speaking.
 
-What we can say:
+Also useful to know:
 
 - FutureAcad's [AI Tutor](/build/product/ai-tutor), a separate voice-first product, works in 50+ languages.
 - You can **test the languages you need** before you commit. Email [info@futureacad.ae](mailto:info@futureacad.ae) with the languages and call types you expect, and we will tell you what the agent handles today.
@@ -92,7 +92,7 @@ A free 5-minute, 12-question check that gives a score out of 100 and your top th
 
 ### Does an AI voice calling platform support Arabic and English?
 
-FutureAcad's published CRM Voice Agent description does not list its languages, so we do not claim them here. Email [info@futureacad.ae](mailto:info@futureacad.ae) with the languages you need and we will confirm what the agent handles today.
+Yes. The CRM Voice Agent speaks thirteen languages, from English, Arabic and Hindi to Spanish, Japanese and Mandarin, with auto-detect, so it can answer in the language the caller is speaking. Email [info@futureacad.ae](mailto:info@futureacad.ae) with the languages you need and we will confirm them for your use case.
 
 ### How can an AI voice agent make and receive calls for my business?
 
