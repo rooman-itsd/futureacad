@@ -1,5 +1,5 @@
 ---
-title: "Deep Tech AI Companies in Dubai: How to Choose a Production AI Partner | FutureAcad"
+title: "Deep Tech AI Companies in Dubai: How to Choose | FutureAcad"
 description: "Looking for a deep tech AI company or startup in Dubai? What to check before you hire one, and how FutureAcad builds AI that runs in production."
 slug: "deep-tech-ai-companies-dubai"
 date: "2026-11-27"

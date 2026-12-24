@@ -1,6 +1,6 @@
 ---
-title: "Voice-Based AI Tutor: Learn by Talking, in 50+ Languages"
-description: "FutureAcad's voice-based AI tutor lets you speak and hear answers in 50+ languages, hands-free on your phone, with Socratic questions that guide you to the answer."
+title: "Voice-Based AI Tutor: Learn by Talking | FutureAcad"
+description: "FutureAcad's voice-based AI tutor lets you speak and hear answers in 50+ languages, hands-free, with Socratic questions that guide you."
 slug: "voice-based-ai-tutor"
 date: "2026-12-09"
 updated: "2026-12-09"

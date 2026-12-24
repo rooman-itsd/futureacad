@@ -1,5 +1,5 @@
 ---
-title: "AI Tutor: Voice-First, Socratic Learning in 50+ Languages"
+title: "AI Tutor: Voice-First Learning, 50+ Languages | FutureAcad"
 description: "Talk to your AI tutor instead of typing. FutureAcad's AI Tutor is voice-first in 50+ languages, and teaches by Socratic questioning."
 slug: "ai-tutor-voice-first-learning"
 date: "2026-11-27"

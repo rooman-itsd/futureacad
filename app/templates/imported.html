@@ -2,7 +2,7 @@
 {# Build / Transform / Staffing / GCC / Careers pages. The content comes from
    app/content/imported.json (see scripts/import_rooman.py) as typed blocks;
    this template maps each block type onto the landing page's components. #}
-{% block title %}{{ page.title }} — FutureAcad{% endblock %}
+{% block title %}{{ page.title if 'FutureAcad' in page.title else page.title ~ ' — FutureAcad' }}{% endblock %}
 {% block description %}{{ page.description }}{% endblock %}
 {% block head %}{% if faq_schema %}<script type="application/ld+json">{{ faq_schema|tojson }}</script>{% endif %}
   <script type="application/ld+json">{{ page_schema|tojson }}</script>{% endblock %}
