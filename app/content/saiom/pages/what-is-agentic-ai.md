@@ -1,5 +1,5 @@
 ---
-title: "What Is Agentic AI? A Plain-English Guide for Business Teams | FutureAcad"
+title: "What Is Agentic AI? A Plain-English Guide | FutureAcad"
 description: "Agentic AI plans and carries out multi-step tasks on its own, using tools and your data. Here is how it works, where it fits and how to start safely."
 slug: "what-is-agentic-ai"
 date: "2026-11-26"

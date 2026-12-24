@@ -1,5 +1,5 @@
 ---
-title: "How to Build an AI Agent for Your Business: 6 Steps | FutureAcad"
+title: "How to Build an AI Agent: 6 Steps for Business | FutureAcad"
 description: "A practical six-step guide to building an AI agent: pick the process, set limits, connect tools, test, launch with a person in the loop, then measure."
 slug: "how-to-build-an-ai-agent"
 date: "2026-11-26"

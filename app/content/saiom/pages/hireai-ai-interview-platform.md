@@ -1,5 +1,5 @@
 ---
-title: "HireAI: Rubric-Scored AI Interviews with Proctoring"
+title: "AI Interview Platform: HireAI Rubric Scoring | FutureAcad"
 description: "Cut first-round interview time without lowering the bar. HireAI scores every candidate on a rubric, with proctoring, recordings and transcripts."
 slug: "hireai-ai-interview-platform"
 date: "2026-11-27"

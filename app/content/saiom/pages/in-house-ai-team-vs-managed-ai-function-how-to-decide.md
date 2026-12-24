@@ -1,5 +1,5 @@
 ---
-title: "In-House AI Team vs Managed AI Function: How to Decide"
+title: "In-House AI Team vs Managed AI Function | FutureAcad"
 description: "Build AI in-house or outsource a function billed per transaction? And for Bengaluru mid-sized firms: own GCC or managed pods? A plain-English guide."
 slug: "in-house-ai-team-vs-managed-ai-function-how-to-decide"
 date: "2026-11-27"

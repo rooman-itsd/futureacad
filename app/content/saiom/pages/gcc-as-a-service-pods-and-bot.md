@@ -1,5 +1,5 @@
 ---
-title: "GCC-as-a-Service: Dedicated Engineering Pods and BOT | FutureAcad"
+title: "GCC-as-a-Service: Dedicated Pods and BOT | FutureAcad"
 description: "Startup or mid-market? Start with a dedicated 3–6 engineer pod in India, no Indian entity needed, and a Build–Operate–Transfer exit. See how it compares."
 slug: "gcc-as-a-service-pods-and-bot"
 date: "2026-11-27"

@@ -1,5 +1,5 @@
 ---
-title: "How to Choose an AI Development Company in the UAE | FutureAcad"
+title: "How to Choose an AI Development Company, UAE | FutureAcad"
 description: "A practical checklist for choosing an AI development company in the UAE: scope, timeline, testing on your data, support after launch and security standards."
 slug: "how-to-choose-an-ai-development-company-uae"
 author: "FutureAcad"
