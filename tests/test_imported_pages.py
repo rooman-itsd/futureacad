@@ -45,7 +45,7 @@ OFF_MENU = {
 OFF_MENU |= {p for p in PATHS if p.startswith("transform/case-study/")}
 # Guides sit in the footer and on the /guides page, not in the menu.
 OFF_MENU |= {p for p in PATHS if p == "guides" or p.startswith("guides/")}
-UNLINKED = {"build/omnis", "build/bluelinked"}
+UNLINKED = {"build/omnis", "build/bluelinked", "careers"}
 
 
 def test_nav_links_to_the_local_pages(client):
@@ -56,9 +56,10 @@ def test_nav_links_to_the_local_pages(client):
 
 
 @pytest.mark.parametrize("url", ["/", "/about", "/services", "/work", "/build/products"])
-def test_footer_links_careers_and_the_legal_pages(client, url):
+def test_footer_links_the_legal_pages_but_not_careers(client, url):
     page, footer = client.get(url).get_data(as_text=True).split('<footer class="fa-footer">', 1)
-    for path in ("careers", "privacy", "terms"):
+    assert 'href="/careers"' not in footer, url
+    for path in ("privacy", "terms"):
         assert f'href="/{path}"' in footer, (url, path)
         # Footer only: the menu tabs stay as they are.
         assert f'href="/{path}"' not in page, (url, path)
