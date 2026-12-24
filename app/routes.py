@@ -316,7 +316,7 @@ def llms():
 
 
 # Pages no other page links to (SAIOM audit); they stay reachable but are not listed.
-SITEMAP_SKIP = {"build/omnis", "build/bluelinked"}
+SITEMAP_SKIP = {"build/omnis", "build/bluelinked", "careers"}
 
 
 @main.route("/sitemap.xml")

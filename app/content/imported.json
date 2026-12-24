@@ -18494,8 +18494,8 @@
   },
   "careers": {
     "path": "careers",
-    "title": "Careers: Come Build India’s AI Future with Us",
-    "description": "Come build India’s AI future with us. What you get at FutureAcad, and how to apply — email info@futureacad.ae with your CV and the pillar you see yourself in.",
+    "title": "Careers at FutureAcad: We Are Not Hiring Right Now",
+    "description": "FutureAcad is not hiring at the moment and does not review unsolicited CVs. For business enquiries, use the contact page.",
     "hero": {
       "id": "",
       "dark": false,
@@ -18506,21 +18506,21 @@
         },
         {
           "t": "p",
-          "html": "Whether you’re a seasoned technologist, educator, partnerships professional or early-career professional — FutureAcad has a role for people who want their work to matter."
+          "html": "FutureAcad is not hiring at the moment, and we do not review CVs sent to our business email address."
         },
         {
           "t": "buttons",
           "items": [
             {
-              "text": "Email info@futureacad.ae →",
-              "href": "mailto:info@futureacad.ae",
+              "text": "Business enquiries →",
+              "href": "/contact",
               "primary": true
             }
           ]
         }
       ],
       "h1": {
-        "main": "Come build India’s AI future with us.",
+        "main": "We are not hiring right now.",
         "accent": ""
       }
     },
@@ -18530,64 +18530,12 @@
         "dark": false,
         "blocks": [
           {
-            "t": "cards",
-            "ordered": false,
-            "items": [
-              {
-                "href": "",
-                "atoms": [
-                  {
-                    "k": "title",
-                    "text": "Meaningful work"
-                  },
-                  {
-                    "k": "text",
-                    "html": "Your work reaches 1.3M+ engineers in our talent pool, 1,000+ hiring companies, captive teams across three hubs and clients in 13 international markets. Scale that’s hard to match."
-                  }
-                ]
-              },
-              {
-                "href": "",
-                "atoms": [
-                  {
-                    "k": "title",
-                    "text": "AI-native stack"
-                  },
-                  {
-                    "k": "text",
-                    "html": "Build with Claude, Cursor, modern AI tooling. Ship at pace in a culture that values shipping over showing."
-                  }
-                ]
-              },
-              {
-                "href": "",
-                "atoms": [
-                  {
-                    "k": "title",
-                    "text": "Career growth"
-                  },
-                  {
-                    "k": "text",
-                    "html": "FutureAcad is growing across LEARN, BUILD and TRANSFORM. Many of these roles are entirely new at FutureAcad."
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "title": "What you’ll get at FutureAcad."
-      },
-      {
-        "id": "",
-        "dark": false,
-        "blocks": [
-          {
             "t": "p",
-            "html": "Email <a href=\"mailto:info@futureacad.ae\">info@futureacad.ae</a> with your CV and tell us which pillar interests you: LEARN, BUILD, TRANSFORM or PARTNER. We respond within a week."
+            "html": "Please do not email CVs to info@futureacad.ae. That inbox is for customers and partners, and CVs sent there are not read."
           },
           {
-            "t": "h3",
-            "text": "Or join a StartupVarsity team"
+            "t": "p",
+            "html": "If you are a founder or a student, our StartupVarsity programme is a separate route:"
           },
           {
             "t": "list",
@@ -18597,7 +18545,7 @@
             ]
           }
         ],
-        "title": "How to apply"
+        "title": "Not looking for a job?"
       }
     ]
   },
